@@ -1,0 +1,11 @@
+{
+  "simple": {},
+  "specific": {
+    "img_bbox": {
+      "n": 260,
+      "errors": 0,
+      "exact": 0.4115,
+      "layout_agrees": 0.6423
+    }
+  }
+}

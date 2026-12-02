@@ -1,0 +1,26 @@
+{
+  "bbox": {
+    "n": 120,
+    "joint": 0.175,
+    "fields": {
+      "left": 0.5667,
+      "right": 0.4583,
+      "above": 0.7083,
+      "under": 0.65,
+      "overlap": 0.775
+    },
+    "seconds": 1.08
+  },
+  "bbox_diff": {
+    "n": 120,
+    "joint": 0.775,
+    "fields": {
+      "left": 0.9417,
+      "right": 0.9417,
+      "above": 0.8583,
+      "under": 0.8583,
+      "overlap": 0.9833
+    },
+    "seconds": 1.02
+  }
+}

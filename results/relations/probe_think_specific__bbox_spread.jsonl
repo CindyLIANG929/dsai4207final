@@ -1,0 +1,10 @@
+{"item_id": "psg_1159699__above__01", "pred": null, "gold": "over", "seconds": 76.4, "tokens": 3269, "error": null}
+{"item_id": "psg_1593095__front__01", "pred": null, "gold": "in front of", "seconds": 147.3, "tokens": 3640, "error": null}
+{"item_id": "psg_2316353__overlap__03", "pred": "on", "gold": "on", "seconds": 707.1, "tokens": 3609, "raw_tail": "", "error": null}
+{"item_id": "psg_2320491__above__17", "pred": null, "gold": "flying over", "seconds": 43.0, "tokens": 1849, "error": null}
+{"item_id": "psg_2321981__overlap__01", "pred": null, "gold": "in", "seconds": 81.8, "tokens": 3528, "error": null}
+{"item_id": "psg_2322038__above__24", "pred": null, "gold": "jumping over", "seconds": 83.6, "tokens": 3588, "error": null}
+{"item_id": "psg_2322560__overlap__02", "pred": "on", "gold": "standing on", "seconds": 196.8, "tokens": 4776, "raw_tail": "", "error": null}
+{"item_id": "psg_2326314__overlap__05", "pred": null, "gold": "attached to", "seconds": 99.8, "tokens": 3661, "error": null}
+{"item_id": "psg_2328803__overlap__04", "pred": "on", "gold": "driving on", "seconds": 179.1, "tokens": 4487, "raw_tail": "", "error": null}
+{"item_id": "psg_2330458__beside__01", "pred": null, "gold": "beside", "seconds": 63.9, "tokens": 2755, "error": null}

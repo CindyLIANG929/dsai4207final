@@ -1,0 +1,260 @@
+{"item_id": "psg_107907__pavement_merged_1__building_other_merged_1", "picks": ["in front of", "beside", "on"], "gold": "in front of", "seconds": 0.9, "error": null}
+{"item_id": "psg_107912__building_other_merged_1__platform_1", "picks": ["on", "beside", "in"], "gold": "sitting on", "seconds": 0.8, "error": null}
+{"item_id": "psg_107912__person_1__sand_1", "picks": ["standing on", "walking on", "carrying"], "gold": "on", "seconds": 0.9, "error": null}
+{"item_id": "psg_107912__wall_other_merged_1__platform_1", "picks": ["on", "beside", "attached to"], "gold": "sitting on", "seconds": 0.8, "error": null}
+{"item_id": "psg_1159300__truck_2__road_1", "picks": ["parked on", "standing on", "driving on"], "gold": "parked on", "seconds": 1.1, "error": null}
+{"item_id": "psg_1159438__person_2__road_1", "picks": ["standing on", "walking on", "in"], "gold": "sitting on", "seconds": 1.4, "error": null}
+{"item_id": "psg_1159449__person_9__playingfield_1", "picks": ["standing on", "playing", "in"], "gold": "running on", "seconds": 1.0, "error": null}
+{"item_id": "psg_1159478__wall_other_merged_1__tv_1", "picks": ["hanging from", "on", "in front of"], "gold": "on back of", "seconds": 1.1, "error": null}
+{"item_id": "psg_1159501__person_1__laptop_2", "picks": ["looking at", "sitting on", "beside"], "gold": "touching", "seconds": 1.0, "error": null}
+{"item_id": "psg_1159501__person_2__person_1", "picks": ["sitting on", "beside", "looking at"], "gold": "attached to", "seconds": 1.0, "error": null}
+{"item_id": "psg_1159557__person_1__couch_2", "picks": ["sitting on", "lying on", "leaning on"], "gold": "lying on", "seconds": 1.2, "error": null}
+{"item_id": "psg_1159597__horse_1__sand_1", "picks": ["standing on", "beside", "in"], "gold": "walking on", "seconds": 0.9, "error": null}
+{"item_id": "psg_1159602__traffic_light_3__traffic_light_1", "picks": ["beside", "on", "in"], "gold": "beside", "seconds": 1.2, "error": null}
+{"item_id": "psg_1159654__person_2__floor_other_merged_1", "picks": ["standing on", "walking on", "in"], "gold": "walking on", "seconds": 0.9, "error": null}
+{"item_id": "psg_1159699__shelf_1__person_2", "picks": ["sitting on", "in", "attached to"], "gold": "over", "seconds": 1.0, "error": null}
+{"item_id": "psg_1159699__shelf_1__person_6", "picks": ["sitting on", "in", "beside"], "gold": "over", "seconds": 1.1, "error": null}
+{"item_id": "psg_1159713__bicycle_3__road_1", "picks": ["riding", "on", "driving on"], "gold": "driving on", "seconds": 1.1, "error": null}
+{"item_id": "psg_1159765__light_1__ceiling_merged_1", "picks": ["hanging from", "attached to", "on"], "gold": "hanging from", "seconds": 1.4, "error": null}
+{"item_id": "psg_1159765__microwave_1__cabinet_merged_1", "picks": ["in", "on", "beside"], "gold": "in", "seconds": 1.4, "error": null}
+{"item_id": "psg_1159890__car_12__car_13", "picks": ["beside", "driving on", "in front of"], "gold": "in front of", "seconds": 1.1, "error": null}
+{"item_id": "psg_1159891__bus_4__road_1", "picks": ["driving on", "on", "parked on"], "gold": "driving on", "seconds": 1.5, "error": null}
+{"item_id": "psg_1160213__person_3__road_1", "picks": ["on", "beside", "in"], "gold": "walking on", "seconds": 1.3, "error": null}
+{"item_id": "psg_150298__train_1__railroad_1", "picks": ["on", "driving on", "beside"], "gold": "parked on", "seconds": 0.9, "error": null}
+{"item_id": "psg_150323__toilet_1__wall_other_merged_1", "picks": ["in", "beside", "attached to"], "gold": "attached to", "seconds": 0.8, "error": null}
+{"item_id": "psg_150323__towel_1__wall_other_merged_1", "picks": ["hanging from", "attached to", "beside"], "gold": "hanging from", "seconds": 0.8, "error": null}
+{"item_id": "psg_150502__curtain_1__wall_other_merged_1", "picks": ["hanging from", "attached to", "enclosing"], "gold": "hanging from", "seconds": 1.0, "error": null}
+{"item_id": "psg_1591847__car_1__road_1", "picks": ["parked on", "driving on", "in"], "gold": "parked on", "seconds": 0.8, "error": null}
+{"item_id": "psg_1591955__bus_1__railroad_1", "picks": ["on", "driving on", "running on"], "gold": "driving on", "seconds": 1.4, "error": null}
+{"item_id": "psg_1591955__car_2__road_1", "picks": ["driving on", "on", "beside"], "gold": "driving on", "seconds": 1.4, "error": null}
+{"item_id": "psg_1592074__wine_glass_10__table_merged_1", "picks": ["on", "beside", "in"], "gold": "on", "seconds": 1.9, "error": null}
+{"item_id": "psg_1592294__person_9__person_8", "picks": ["beside", "in front of", "standing on"], "gold": "walking on", "seconds": 1.6, "error": null}
+{"item_id": "psg_1592383__towel_1__wall_tile_1", "picks": ["hanging from", "attached to", "in"], "gold": "hanging from", "seconds": 0.9, "error": null}
+{"item_id": "psg_1592437__light_1__ceiling_merged_1", "picks": ["hanging from", "on", "in"], "gold": "hanging from", "seconds": 1.0, "error": null}
+{"item_id": "psg_1592437__light_1__person_7", "picks": ["in", "beside", "on"], "gold": "in front of", "seconds": 1.0, "error": null}
+{"item_id": "psg_1592516__bicycle_5__wall_other_merged_1", "picks": ["hanging from", "attached to", "beside"], "gold": "hanging from", "seconds": 1.0, "error": null}
+{"item_id": "psg_1592525__boat_3__river_1", "picks": ["in", "beside", "on"], "gold": "driving on", "seconds": 1.3, "error": null}
+{"item_id": "psg_1592537__handbag_4__platform_1", "picks": ["hanging from", "beside", "in"], "gold": "over", "seconds": 1.0, "error": null}
+{"item_id": "psg_1592722__wall_other_merged_1__oven_1", "picks": ["beside", "in front of", "enclosing"], "gold": "enclosing", "seconds": 0.9, "error": null}
+{"item_id": "psg_1592834__car_1__road_1", "picks": ["driving on", "parked on", "in"], "gold": "parked on", "seconds": 1.0, "error": null}
+{"item_id": "psg_1592834__traffic_light_2__traffic_light_9", "picks": ["beside", "on", "in"], "gold": "beside", "seconds": 1.3, "error": null}
+{"item_id": "psg_1593095__person_1__mountain_merged_1", "picks": ["in front of", "beside", "standing on"], "gold": "in front of", "seconds": 0.9, "error": null}
+{"item_id": "psg_1593095__suitcase_1__suitcase_2", "picks": ["on back of", "carrying", "attached to"], "gold": "attached to", "seconds": 0.8, "error": null}
+{"item_id": "psg_1593185__person_4__wall_other_merged_1", "picks": ["in", "beside", "on"], "gold": "leaning on", "seconds": 1.4, "error": null}
+{"item_id": "psg_1593187__light_1__ceiling_merged_1", "picks": ["hanging from", "on", "in"], "gold": "hanging from", "seconds": 1.0, "error": null}
+{"item_id": "psg_1593263__bed_1__rug_merged_1", "picks": ["in", "beside", "on"], "gold": "over", "seconds": 1.1, "error": null}
+{"item_id": "psg_1593263__curtain_1__wall_other_merged_1", "picks": ["hanging from", "attached to", "enclosing"], "gold": "hanging from", "seconds": 1.1, "error": null}
+{"item_id": "psg_2315372__person_9__pavement_merged_1", "picks": ["walking on", "standing on", "in"], "gold": "walking on", "seconds": 1.0, "error": null}
+{"item_id": "psg_2315399__kite_1__person_6", "picks": ["flying over", "attached to", "in"], "gold": "flying over", "seconds": 0.9, "error": null}
+{"item_id": "psg_2315487__bear_1__rock_merged_1", "picks": ["lying on", "on", "beside"], "gold": "sitting on", "seconds": 0.8, "error": null}
+{"item_id": "psg_2315487__wall_stone_1__bear_1", "picks": ["lying on", "beside", "in"], "gold": "enclosing", "seconds": 0.9, "error": null}
+{"item_id": "psg_2315515__bed_1__floor_other_merged_1", "picks": ["on", "lying on", "in"], "gold": "on", "seconds": 0.8, "error": null}
+{"item_id": "psg_2315665__orange_1__wall_other_merged_1", "picks": ["painted on", "in", "beside"], "gold": "on", "seconds": 0.9, "error": null}
+{"item_id": "psg_2315689__kite_6__sand_1", "picks": ["flying over", "on", "in"], "gold": "flying over", "seconds": 1.1, "error": null}
+{"item_id": "psg_2315804__person_1__bus_1", "picks": ["in", "exiting", "standing on"], "gold": "in", "seconds": 1.2, "error": null}
+{"item_id": "psg_2315804__person_3__bus_1", "picks": ["exiting", "standing on", "in"], "gold": "in", "seconds": 1.2, "error": null}
+{"item_id": "psg_2315804__person_6__bus_1", "picks": ["exiting", "standing on", "in"], "gold": "leaning on", "seconds": 1.2, "error": null}
+{"item_id": "psg_2315807__sky_other_merged_1__tree_merged_1", "picks": ["in", "beside", "over"], "gold": "over", "seconds": 0.8, "error": null}
+{"item_id": "psg_2315807__train_1__railroad_1", "picks": ["on", "running on", "driving on"], "gold": "driving on", "seconds": 0.9, "error": null}
+{"item_id": "psg_2315894__sky_other_merged_1__airplane_1", "picks": ["flying over", "in", "over"], "gold": "over", "seconds": 0.8, "error": null}
+{"item_id": "psg_2315936__zebra_3__tree_merged_1", "picks": ["in", "beside", "attached to"], "gold": "in front of", "seconds": 0.9, "error": null}
+{"item_id": "psg_2316024__bird_1__grass_merged_1", "picks": ["in", "on", "standing on"], "gold": "sitting on", "seconds": 0.8, "error": null}
+{"item_id": "psg_2316037__chair_1__wall_other_merged_1", "picks": ["in", "beside", "on"], "gold": "leaning on", "seconds": 0.8, "error": null}
+{"item_id": "psg_2316209__person_12__playingfield_1", "picks": ["standing on", "playing", "running on"], "gold": "running on", "seconds": 1.5, "error": null}
+{"item_id": "psg_2316209__person_13__playingfield_1", "picks": ["standing on", "playing", "running on"], "gold": "running on", "seconds": 1.5, "error": null}
+{"item_id": "psg_2316209__person_1__playingfield_1", "picks": ["standing on", "playing", "running on"], "gold": "running on", "seconds": 1.5, "error": null}
+{"item_id": "psg_2316209__person_4__playingfield_1", "picks": ["standing on", "running on", "playing"], "gold": "running on", "seconds": 1.5, "error": null}
+{"item_id": "psg_2316209__person_5__playingfield_1", "picks": ["standing on", "running on", "playing"], "gold": "running on", "seconds": 1.5, "error": null}
+{"item_id": "psg_2316209__person_6__playingfield_1", "picks": ["standing on", "running on", "playing"], "gold": "running on", "seconds": 1.5, "error": null}
+{"item_id": "psg_2316209__person_7__playingfield_1", "picks": ["standing on", "on", "walking on"], "gold": "standing on", "seconds": 1.5, "error": null}
+{"item_id": "psg_2316209__person_8__playingfield_1", "picks": ["standing on", "playing", "running on"], "gold": "running on", "seconds": 1.5, "error": null}
+{"item_id": "psg_2316244__boat_1__sea_1", "picks": ["in", "beside", "on"], "gold": "parked on", "seconds": 1.3, "error": null}
+{"item_id": "psg_2316244__tree_merged_1__building_other_merged_1", "picks": ["in", "beside", "on"], "gold": "enclosing", "seconds": 0.9, "error": null}
+{"item_id": "psg_2316278__sky_other_merged_1__tree_merged_1", "picks": ["in", "beside", "over"], "gold": "over", "seconds": 0.7, "error": null}
+{"item_id": "psg_2316313__car_1__gravel_1", "picks": ["parked on", "on", "beside"], "gold": "parked on", "seconds": 0.9, "error": null}
+{"item_id": "psg_2316316__person_14__road_1", "picks": ["on", "walking on", "in"], "gold": "walking on", "seconds": 1.0, "error": null}
+{"item_id": "psg_2316321__person_1__skis_1", "picks": ["standing on", "riding", "on"], "gold": "standing on", "seconds": 0.9, "error": null}
+{"item_id": "psg_2316331__banana_14__wall_other_merged_1", "picks": ["hanging from", "in front of", "on"], "gold": "hanging from", "seconds": 1.0, "error": null}
+{"item_id": "psg_2316353__toilet_1__wall_wood_1", "picks": ["beside", "in front of", "attached to"], "gold": "on back of", "seconds": 1.2, "error": null}
+{"item_id": "psg_2316353__towel_1__wall_tile_1", "picks": ["on", "beside", "in front of"], "gold": "on", "seconds": 1.1, "error": null}
+{"item_id": "psg_2316438__person_2__building_other_merged_1", "picks": ["standing on", "in front of", "beside"], "gold": "leaning on", "seconds": 1.4, "error": null}
+{"item_id": "psg_2316488__bottle_1__table_merged_1", "picks": ["on", "beside", "in"], "gold": "on", "seconds": 0.8, "error": null}
+{"item_id": "psg_2316621__bird_1__sea_1", "picks": ["flying over", "in", "beside"], "gold": "flying over", "seconds": 0.8, "error": null}
+{"item_id": "psg_2316640__frisbee_4__frisbee_2", "picks": ["in", "beside", "on"], "gold": "beside", "seconds": 1.0, "error": null}
+{"item_id": "psg_2316743__tree_merged_1__building_other_merged_1", "picks": ["in front of", "beside", "enclosing"], "gold": "enclosing", "seconds": 0.9, "error": null}
+{"item_id": "psg_2316884__cat_1__bed_1", "picks": ["lying on", "on", "beside"], "gold": "lying on", "seconds": 0.8, "error": null}
+{"item_id": "psg_2316884__cat_2__bed_1", "picks": ["lying on", "on", "beside"], "gold": "lying on", "seconds": 0.8, "error": null}
+{"item_id": "psg_2317073__airplane_1__road_1", "picks": ["parked on", "on", "standing on"], "gold": "parked on", "seconds": 0.8, "error": null}
+{"item_id": "psg_2317073__grass_merged_1__road_1", "picks": ["parked on", "on", "standing on"], "gold": "enclosing", "seconds": 0.8, "error": null}
+{"item_id": "psg_2317125__motorcycle_1__road_1", "picks": ["driving on", "riding", "on"], "gold": "driving on", "seconds": 1.0, "error": null}
+{"item_id": "psg_2317125__tree_merged_1__grass_merged_1", "picks": ["in", "beside", "on"], "gold": "on", "seconds": 0.9, "error": null}
+{"item_id": "psg_2317187__sheep_2__grass_merged_1", "picks": ["lying on", "on", "in"], "gold": "sitting on", "seconds": 0.8, "error": null}
+{"item_id": "psg_2317222__motorcycle_1__motorcycle_2", "picks": ["beside", "parked on", "touching"], "gold": "attached to", "seconds": 0.9, "error": null}
+{"item_id": "psg_2317563__bottle_2__sink_1", "picks": ["in", "beside", "on"], "gold": "beside", "seconds": 0.8, "error": null}
+{"item_id": "psg_2317563__person_1__mirror_stuff_1", "picks": ["in", "looking at", "beside"], "gold": "in", "seconds": 0.8, "error": null}
+{"item_id": "psg_2317756__person_1__bench_1", "picks": ["sitting on", "on", "beside"], "gold": "sitting on", "seconds": 0.8, "error": null}
+{"item_id": "psg_2317756__person_1__person_2", "picks": ["touching", "sitting on", "talking to"], "gold": "touching", "seconds": 0.9, "error": null}
+{"item_id": "psg_2317756__person_2__person_1", "picks": ["touching", "sitting on", "talking to"], "gold": "touching", "seconds": 0.9, "error": null}
+{"item_id": "psg_2317766__book_1__table_merged_1", "picks": ["on", "lying on", "sitting on"], "gold": "on", "seconds": 0.9, "error": null}
+{"item_id": "psg_2317927__clock_1__building_other_merged_1", "picks": ["hanging from", "on", "in"], "gold": "attached to", "seconds": 1.1, "error": null}
+{"item_id": "psg_2318059__door_stuff_1__wall_other_merged_1", "picks": ["in", "beside", "attached to"], "gold": "on", "seconds": 0.8, "error": null}
+{"item_id": "psg_2318112__kite_6__sky_other_merged_1", "picks": ["flying over", "in", "over"], "gold": "flying over", "seconds": 1.5, "error": null}
+{"item_id": "psg_2318192__bus_2__road_1", "picks": ["driving on", "on", "parked on"], "gold": "driving on", "seconds": 1.1, "error": null}
+{"item_id": "psg_2318216__person_2__dining_table_1", "picks": ["sitting on", "standing on", "in"], "gold": "touching", "seconds": 1.1, "error": null}
+{"item_id": "psg_2318317__person_1__traffic_light_3", "picks": ["in front of", "beside", "on"], "gold": "beside", "seconds": 1.0, "error": null}
+{"item_id": "psg_2318317__truck_2__road_1", "picks": ["parked on", "driving on", "in"], "gold": "driving on", "seconds": 1.1, "error": null}
+{"item_id": "psg_2318341__person_3__chair_1", "picks": ["sitting on", "beside", "in"], "gold": "sitting on", "seconds": 1.6, "error": null}
+{"item_id": "psg_2318455__light_1__building_other_merged_1", "picks": ["parked on", "beside", "in front of"], "gold": "attached to", "seconds": 0.9, "error": null}
+{"item_id": "psg_2318492__person_2__snow_1", "picks": ["standing on", "walking on", "on"], "gold": "standing on", "seconds": 0.8, "error": null}
+{"item_id": "psg_2318695__person_1__horse_2", "picks": ["standing on", "riding", "on back of"], "gold": "standing on", "seconds": 0.9, "error": null}
+{"item_id": "psg_2318948__handbag_2__pavement_merged_1", "picks": ["sitting on", "beside", "on"], "gold": "on", "seconds": 1.0, "error": null}
+{"item_id": "psg_2319255__person_2__bridge_1", "picks": ["on", "beside", "attached to"], "gold": "standing on", "seconds": 0.8, "error": null}
+{"item_id": "psg_2319255__sea_1__bridge_1", "picks": ["in", "beside", "on"], "gold": "enclosing", "seconds": 0.8, "error": null}
+{"item_id": "psg_2319314__car_1__train_1", "picks": ["in front of", "beside", "crossing"], "gold": "in front of", "seconds": 1.0, "error": null}
+{"item_id": "psg_2319395__truck_1__road_1", "picks": ["parked on", "driving on", "in"], "gold": "parked on", "seconds": 1.0, "error": null}
+{"item_id": "psg_2319395__truck_3__road_1", "picks": ["parked on", "driving on", "beside"], "gold": "parked on", "seconds": 1.4, "error": null}
+{"item_id": "psg_2319448__banana_1__chair_2", "picks": ["sitting on", "leaning on", "on"], "gold": "leaning on", "seconds": 1.0, "error": null}
+{"item_id": "psg_2319533__zebra_2__dirt_merged_1", "picks": ["standing on", "beside", "in"], "gold": "beside", "seconds": 0.8, "error": null}
+{"item_id": "psg_2319690__bird_1__tree_merged_1", "picks": ["flying over", "in front of", "over"], "gold": "flying over", "seconds": 0.8, "error": null}
+{"item_id": "psg_2319690__tree_merged_1__grass_merged_1", "picks": ["flying over", "in front of", "beside"], "gold": "enclosing", "seconds": 0.9, "error": null}
+{"item_id": "psg_2319779__couch_1__wall_other_merged_1", "picks": ["sitting on", "on", "leaning on"], "gold": "leaning on", "seconds": 0.8, "error": null}
+{"item_id": "psg_2319779__pillow_1__wall_other_merged_1", "picks": ["in", "beside", "attached to"], "gold": "leaning on", "seconds": 0.8, "error": null}
+{"item_id": "psg_2320104__fence_merged_1__elephant_2", "picks": ["enclosing", "in front of", "beside"], "gold": "enclosing", "seconds": 0.9, "error": null}
+{"item_id": "psg_2320161__grass_merged_1__fence_merged_1", "picks": ["enclosing", "in", "attached to"], "gold": "in front of", "seconds": 0.9, "error": null}
+{"item_id": "psg_2320471__person_5__bench_1", "picks": ["sitting on", "leaning on", "in"], "gold": "sitting on", "seconds": 1.1, "error": null}
+{"item_id": "psg_2320471__person_5__towel_1", "picks": ["holding", "touching", "carrying"], "gold": "touching", "seconds": 1.0, "error": null}
+{"item_id": "psg_2320471__tennis_racket_1__bench_1", "picks": ["sitting on", "leaning on", "on"], "gold": "leaning on", "seconds": 1.1, "error": null}
+{"item_id": "psg_2320491__airplane_2__sea_1", "picks": ["flying over", "over", "in"], "gold": "flying over", "seconds": 0.9, "error": null}
+{"item_id": "psg_2320896__bird_1__mountain_merged_1", "picks": ["flying over", "in front of", "on"], "gold": "standing on", "seconds": 0.9, "error": null}
+{"item_id": "psg_2320896__bird_3__mountain_merged_1", "picks": ["flying over", "in front of", "over"], "gold": "flying over", "seconds": 0.9, "error": null}
+{"item_id": "psg_2320956__boat_1__sea_1", "picks": ["in", "on", "beside"], "gold": "driving on", "seconds": 1.1, "error": null}
+{"item_id": "psg_2320956__boat_5__sea_1", "picks": ["in", "on", "beside"], "gold": "driving on", "seconds": 1.1, "error": null}
+{"item_id": "psg_2320956__person_6__sand_1", "picks": ["walking on", "standing on", "in"], "gold": "walking on", "seconds": 1.1, "error": null}
+{"item_id": "psg_2321168__grass_merged_1__stop_sign_1", "picks": ["in", "beside", "on"], "gold": "on back of", "seconds": 0.8, "error": null}
+{"item_id": "psg_2321168__tree_merged_1__grass_merged_1", "picks": ["in", "beside", "attached to"], "gold": "on back of", "seconds": 0.9, "error": null}
+{"item_id": "psg_2321200__airplane_1__sky_other_merged_1", "picks": ["flying over", "in front of", "over"], "gold": "flying over", "seconds": 0.9, "error": null}
+{"item_id": "psg_2321308__person_1__net_1", "picks": ["holding", "in front of", "about to hit"], "gold": "in front of", "seconds": 0.9, "error": null}
+{"item_id": "psg_2321308__person_2__playingfield_1", "picks": ["standing on", "playing", "in"], "gold": "running on", "seconds": 0.9, "error": null}
+{"item_id": "psg_2321324__bird_7__dirt_merged_1", "picks": ["sitting on", "standing on", "in"], "gold": "standing on", "seconds": 1.0, "error": null}
+{"item_id": "psg_2321324__person_2__bench_1", "picks": ["sitting on", "on", "leaning on"], "gold": "sitting on", "seconds": 1.0, "error": null}
+{"item_id": "psg_2321327__potted_plant_1__vase_1", "picks": ["in", "beside", "touching"], "gold": "in", "seconds": 1.0, "error": null}
+{"item_id": "psg_2321354__person_2__fence_merged_1", "picks": ["in front of", "beside", "enclosing"], "gold": "in front of", "seconds": 1.1, "error": null}
+{"item_id": "psg_2321387__person_1__surfboard_1", "picks": ["carrying", "holding", "beside"], "gold": "leaning on", "seconds": 0.9, "error": null}
+{"item_id": "psg_2321539__person_2__sea_1", "picks": ["in", "beside", "standing on"], "gold": "standing on", "seconds": 1.2, "error": null}
+{"item_id": "psg_2321626__bench_2__water_other_1", "picks": ["in", "standing on", "carrying"], "gold": "in", "seconds": 0.9, "error": null}
+{"item_id": "psg_2321972__vase_1__person_1", "picks": ["sitting on", "beside", "in front of"], "gold": "beside", "seconds": 0.8, "error": null}
+{"item_id": "psg_2321981__sink_2__mirror_stuff_1", "picks": ["in front of", "beside", "attached to"], "gold": "in", "seconds": 0.9, "error": null}
+{"item_id": "psg_2322038__person_1__sea_1", "picks": ["jumping over", "flying over", "over"], "gold": "jumping over", "seconds": 1.2, "error": null}
+{"item_id": "psg_2322162__ceiling_merged_1__suitcase_5", "picks": ["hanging from", "on", "attached to"], "gold": "over", "seconds": 1.0, "error": null}
+{"item_id": "psg_2322245__cat_3__pavement_merged_1", "picks": ["in", "beside", "on"], "gold": "walking on", "seconds": 0.9, "error": null}
+{"item_id": "psg_2322264__wall_other_merged_1__pavement_merged_1", "picks": ["on", "beside", "attached to"], "gold": "enclosing", "seconds": 0.9, "error": null}
+{"item_id": "psg_2322287__bench_1__building_other_merged_1", "picks": ["in front of", "beside", "leaning on"], "gold": "beside", "seconds": 0.9, "error": null}
+{"item_id": "psg_2322448__elephant_4__dirt_merged_1", "picks": ["standing on", "walking on", "in"], "gold": "walking on", "seconds": 0.9, "error": null}
+{"item_id": "psg_2322560__cat_1__rug_merged_1", "picks": ["in", "on", "beside"], "gold": "standing on", "seconds": 0.8, "error": null}
+{"item_id": "psg_2322627__airplane_1__sky_other_merged_1", "picks": ["flying over", "in", "beside"], "gold": "flying over", "seconds": 0.8, "error": null}
+{"item_id": "psg_2322640__knife_12__wall_other_merged_1", "picks": ["hanging from", "on", "attached to"], "gold": "hanging from", "seconds": 1.2, "error": null}
+{"item_id": "psg_2322640__knife_2__wall_other_merged_1", "picks": ["hanging from", "attached to", "on"], "gold": "hanging from", "seconds": 1.2, "error": null}
+{"item_id": "psg_2322808__fence_merged_1__road_1", "picks": ["driving on", "parked on", "beside"], "gold": "enclosing", "seconds": 1.0, "error": null}
+{"item_id": "psg_2322808__person_4__fence_merged_1", "picks": ["standing on", "beside", "in front of"], "gold": "leaning on", "seconds": 1.0, "error": null}
+{"item_id": "psg_2322902__sandwich_1__sandwich_2", "picks": ["beside", "in front of", "on"], "gold": "leaning on", "seconds": 1.3, "error": null}
+{"item_id": "psg_2323277__fence_merged_1__road_1", "picks": ["on", "beside", "in front of"], "gold": "beside", "seconds": 1.1, "error": null}
+{"item_id": "psg_2323411__dining_table_2__table_merged_1", "picks": ["on", "beside", "in front of"], "gold": "on", "seconds": 1.1, "error": null}
+{"item_id": "psg_2323746__frisbee_1__dog_1", "picks": ["catching", "about to hit", "touching"], "gold": "flying over", "seconds": 1.0, "error": null}
+{"item_id": "psg_2323787__person_4__dirt_merged_1", "picks": ["sitting on", "on", "beside"], "gold": "sitting on", "seconds": 1.1, "error": null}
+{"item_id": "psg_2323900__horse_1__fence_merged_1", "picks": ["jumping over", "in front of", "touching"], "gold": "jumping over", "seconds": 1.0, "error": null}
+{"item_id": "psg_2323900__person_1__horse_1", "picks": ["riding", "on back of", "carrying"], "gold": "on back of", "seconds": 1.0, "error": null}
+{"item_id": "psg_2324240__potted_plant_1__building_other_merged_1", "picks": ["in", "beside", "attached to"], "gold": "hanging from", "seconds": 0.9, "error": null}
+{"item_id": "psg_2324240__sky_other_merged_1__tree_merged_1", "picks": ["in", "enclosing", "hanging from"], "gold": "over", "seconds": 0.9, "error": null}
+{"item_id": "psg_2324260__skateboard_1__pavement_merged_1", "picks": ["standing on", "on", "attached to"], "gold": "on", "seconds": 0.9, "error": null}
+{"item_id": "psg_2324379__person_14__bench_2", "picks": ["in", "sitting on", "standing on"], "gold": "sitting on", "seconds": 1.4, "error": null}
+{"item_id": "psg_2324379__person_8__playingfield_1", "picks": ["standing on", "running on", "playing"], "gold": "walking on", "seconds": 1.4, "error": null}
+{"item_id": "psg_2324379__wall_other_merged_1__playingfield_1", "picks": ["on", "in front of", "beside"], "gold": "enclosing", "seconds": 1.5, "error": null}
+{"item_id": "psg_2324442__tree_merged_1__orange_1", "picks": ["hanging from", "attached to", "in"], "gold": "enclosing", "seconds": 0.8, "error": null}
+{"item_id": "psg_2324492__potted_plant_2__vase_2", "picks": ["beside", "in front of", "on"], "gold": "in", "seconds": 0.8, "error": null}
+{"item_id": "psg_2324511__wall_other_merged_1__playingfield_1", "picks": ["standing on", "in", "enclosing"], "gold": "enclosing", "seconds": 0.8, "error": null}
+{"item_id": "psg_2324647__person_12__pavement_merged_1", "picks": ["standing on", "walking on", "sitting on"], "gold": "sitting on", "seconds": 1.0, "error": null}
+{"item_id": "psg_2324685__skateboard_1__road_1", "picks": ["on", "standing on", "parked on"], "gold": "driving on", "seconds": 1.0, "error": null}
+{"item_id": "psg_2324764__person_1__pillow_1", "picks": ["leaning on", "touching", "in"], "gold": "lying on", "seconds": 1.4, "error": null}
+{"item_id": "psg_2324812__cell_phone_1__person_4", "picks": ["holding", "talking to", "attached to"], "gold": "touching", "seconds": 0.9, "error": null}
+{"item_id": "psg_2324812__person_1__person_3", "picks": ["in front of", "beside", "attached to"], "gold": "touching", "seconds": 0.9, "error": null}
+{"item_id": "psg_2324868__broccoli_13__bowl_1", "picks": ["in", "enclosing", "carrying"], "gold": "in", "seconds": 1.0, "error": null}
+{"item_id": "psg_2324868__broccoli_7__bowl_1", "picks": ["in", "enclosing", "carrying"], "gold": "in", "seconds": 1.0, "error": null}
+{"item_id": "psg_2324868__spoon_1__bowl_1", "picks": ["in", "carrying", "enclosing"], "gold": "attached to", "seconds": 1.0, "error": null}
+{"item_id": "psg_2325049__grass_merged_1__tree_merged_1", "picks": ["in", "beside", "on"], "gold": "beside", "seconds": 0.8, "error": null}
+{"item_id": "psg_2325083__cat_1__blanket_1", "picks": ["lying on", "on", "beside"], "gold": "lying on", "seconds": 0.8, "error": null}
+{"item_id": "psg_2325083__cat_1__table_merged_1", "picks": ["lying on", "on", "touching"], "gold": "lying on", "seconds": 0.8, "error": null}
+{"item_id": "psg_2325141__airplane_1__pavement_merged_1", "picks": ["parked on", "on", "beside"], "gold": "parked on", "seconds": 0.9, "error": null}
+{"item_id": "psg_2325216__train_1__railroad_1", "picks": ["on", "beside", "driving on"], "gold": "driving on", "seconds": 0.9, "error": null}
+{"item_id": "psg_2325464__pavement_merged_1__building_other_merged_1", "picks": ["in", "enclosing", "standing on"], "gold": "attached to", "seconds": 1.0, "error": null}
+{"item_id": "psg_2325554__grass_merged_1__sea_1", "picks": ["beside", "in front of", "on"], "gold": "beside", "seconds": 0.8, "error": null}
+{"item_id": "psg_2325819__horse_1__grass_merged_1", "picks": ["on", "riding", "carrying"], "gold": "running on", "seconds": 0.9, "error": null}
+{"item_id": "psg_2325819__person_12__person_2", "picks": ["on", "sitting on", "carrying"], "gold": "enclosing", "seconds": 1.0, "error": null}
+{"item_id": "psg_2325819__person_2__tree_merged_1", "picks": ["in", "on back of", "beside"], "gold": "in front of", "seconds": 1.0, "error": null}
+{"item_id": "psg_2325819__person_6__fence_merged_1", "picks": ["riding", "on back of", "sitting on"], "gold": "leaning on", "seconds": 1.1, "error": null}
+{"item_id": "psg_2325881__person_1__chair_1", "picks": ["sitting on", "beside", "leaning on"], "gold": "sitting on", "seconds": 0.9, "error": null}
+{"item_id": "psg_2326062__person_13__pavement_merged_1", "picks": ["walking on", "standing on", "in"], "gold": "on", "seconds": 1.5, "error": null}
+{"item_id": "psg_2326137__broccoli_3__bowl_1", "picks": ["in", "enclosing", "on"], "gold": "in", "seconds": 0.9, "error": null}
+{"item_id": "psg_2326137__person_1__water_other_1", "picks": ["cleaning", "touching", "in"], "gold": "touching", "seconds": 0.9, "error": null}
+{"item_id": "psg_2326190__giraffe_1__giraffe_2", "picks": ["beside", "in front of", "touching"], "gold": "in front of", "seconds": 0.9, "error": null}
+{"item_id": "psg_2326233__person_1__road_1", "picks": ["parked on", "standing on", "on"], "gold": "walking on", "seconds": 0.9, "error": null}
+{"item_id": "psg_2326314__dirt_merged_1__fence_merged_1", "picks": ["enclosing", "in front of", "beside"], "gold": "attached to", "seconds": 1.2, "error": null}
+{"item_id": "psg_2326314__zebra_1__dirt_merged_1", "picks": ["standing on", "in", "walking on"], "gold": "standing on", "seconds": 0.8, "error": null}
+{"item_id": "psg_2326342__person_6__playingfield_1", "picks": ["on", "in", "playing"], "gold": "jumping over", "seconds": 1.1, "error": null}
+{"item_id": "psg_2326416__apple_10__apple_5", "picks": ["beside", "in front of", "touching"], "gold": "beside", "seconds": 1.4, "error": null}
+{"item_id": "psg_2326442__door_stuff_1__wall_other_merged_1", "picks": ["in", "beside", "enclosing"], "gold": "in", "seconds": 0.9, "error": null}
+{"item_id": "psg_2326497__person_1__dog_1", "picks": ["carrying", "holding", "in"], "gold": "touching", "seconds": 0.8, "error": null}
+{"item_id": "psg_2326525__bear_2__bear_1", "picks": ["playing", "touching", "biting"], "gold": "touching", "seconds": 0.8, "error": null}
+{"item_id": "psg_2326525__bear_2__river_1", "picks": ["playing", "touching", "in"], "gold": "in", "seconds": 0.8, "error": null}
+{"item_id": "psg_2326546__light_1__microwave_1", "picks": ["in", "enclosing", "attached to"], "gold": "over", "seconds": 0.9, "error": null}
+{"item_id": "psg_2326554__motorcycle_4__pavement_merged_1", "picks": ["parked on", "on", "standing on"], "gold": "parked on", "seconds": 1.0, "error": null}
+{"item_id": "psg_2326554__person_2__pavement_merged_1", "picks": ["standing on", "in front of", "beside"], "gold": "standing on", "seconds": 1.4, "error": null}
+{"item_id": "psg_2326554__person_5__pavement_merged_1", "picks": ["standing on", "on", "in front of"], "gold": "standing on", "seconds": 1.2, "error": null}
+{"item_id": "psg_2326554__truck_1__pavement_merged_1", "picks": ["parked on", "driving on", "standing on"], "gold": "parked on", "seconds": 1.4, "error": null}
+{"item_id": "psg_2326608__dog_1__couch_1", "picks": ["lying on", "sitting on", "on"], "gold": "lying on", "seconds": 1.0, "error": null}
+{"item_id": "psg_2327041__curtain_1__wall_other_merged_1", "picks": ["hanging from", "attached to", "beside"], "gold": "hanging from", "seconds": 0.9, "error": null}
+{"item_id": "psg_2327107__umbrella_6__umbrella_5", "picks": ["hanging from", "beside", "in front of"], "gold": "attached to", "seconds": 0.9, "error": null}
+{"item_id": "psg_2327201__person_3__playingfield_1", "picks": ["standing on", "walking on", "on"], "gold": "walking on", "seconds": 0.8, "error": null}
+{"item_id": "psg_2327239__elephant_2__dirt_merged_1", "picks": ["standing on", "on", "walking on"], "gold": "lying on", "seconds": 0.9, "error": null}
+{"item_id": "psg_2327248__person_3__person_2", "picks": ["in front of", "beside", "attached to"], "gold": "in front of", "seconds": 1.0, "error": null}
+{"item_id": "psg_2327595__truck_3__road_1", "picks": ["parked on", "driving on", "on"], "gold": "driving on", "seconds": 1.4, "error": null}
+{"item_id": "psg_2327752__car_3__road_1", "picks": ["parked on", "on", "beside"], "gold": "parked on", "seconds": 1.0, "error": null}
+{"item_id": "psg_2327865__sky_other_merged_1__dirt_merged_1", "picks": ["parked on", "on", "beside"], "gold": "over", "seconds": 0.9, "error": null}
+{"item_id": "psg_2328058__sky_other_merged_1__bus_1", "picks": ["in", "on", "beside"], "gold": "over", "seconds": 0.9, "error": null}
+{"item_id": "psg_2328153__chair_1__elephant_1", "picks": ["carrying", "on back of", "attached to"], "gold": "on back of", "seconds": 1.3, "error": null}
+{"item_id": "psg_2328174__person_1__pavement_merged_1", "picks": ["standing on", "holding", "playing with"], "gold": "standing on", "seconds": 0.8, "error": null}
+{"item_id": "psg_2328518__sky_other_merged_1__grass_merged_1", "picks": ["in", "standing on", "enclosing"], "gold": "over", "seconds": 0.9, "error": null}
+{"item_id": "psg_2328617__bench_1__tree_merged_1", "picks": ["in front of", "beside", "on"], "gold": "in front of", "seconds": 0.8, "error": null}
+{"item_id": "psg_2328737__potted_plant_3__wall_other_merged_1", "picks": ["in", "beside", "on"], "gold": "hanging from", "seconds": 1.4, "error": null}
+{"item_id": "psg_2328737__potted_plant_4__table_merged_1", "picks": ["in", "beside", "on"], "gold": "beside", "seconds": 1.0, "error": null}
+{"item_id": "psg_2328737__tv_1__book_3", "picks": ["in", "on", "beside"], "gold": "over", "seconds": 1.4, "error": null}
+{"item_id": "psg_2328803__truck_1__road_1", "picks": ["driving on", "parked on", "on"], "gold": "driving on", "seconds": 1.0, "error": null}
+{"item_id": "psg_2328884__person_1__building_other_merged_1", "picks": ["in", "standing on", "beside"], "gold": "standing on", "seconds": 0.9, "error": null}
+{"item_id": "psg_2329144__person_2__pavement_merged_1", "picks": ["standing on", "walking on", "on"], "gold": "walking on", "seconds": 0.9, "error": null}
+{"item_id": "psg_2329144__person_4__pavement_merged_1", "picks": ["standing on", "walking on", "on"], "gold": "walking on", "seconds": 0.9, "error": null}
+{"item_id": "psg_2329151__book_2__wall_other_merged_1", "picks": ["in", "on", "beside"], "gold": "hanging from", "seconds": 1.0, "error": null}
+{"item_id": "psg_2329151__couch_1__table_merged_1", "picks": ["on", "beside", "in front of"], "gold": "enclosing", "seconds": 1.0, "error": null}
+{"item_id": "psg_2329151__light_1__couch_1", "picks": ["in", "beside", "on"], "gold": "on", "seconds": 0.9, "error": null}
+{"item_id": "psg_2329183__person_1__grass_merged_1", "picks": ["sitting on", "in", "playing with"], "gold": "sitting on", "seconds": 1.0, "error": null}
+{"item_id": "psg_2329183__person_4__person_5", "picks": ["sitting on", "beside", "playing with"], "gold": "in front of", "seconds": 1.0, "error": null}
+{"item_id": "psg_2329210__dirt_merged_1__grass_merged_1", "picks": ["beside", "on", "attached to"], "gold": "attached to", "seconds": 0.9, "error": null}
+{"item_id": "psg_2329228__motorcycle_1__road_1", "picks": ["parked on", "on", "beside"], "gold": "parked on", "seconds": 1.0, "error": null}
+{"item_id": "psg_2329228__sky_other_merged_1__grass_merged_1", "picks": ["in", "on", "beside"], "gold": "over", "seconds": 0.9, "error": null}
+{"item_id": "psg_2329245__airplane_1__sky_other_merged_1", "picks": ["flying over", "in", "over"], "gold": "in", "seconds": 0.8, "error": null}
+{"item_id": "psg_2329460__person_1__playingfield_1", "picks": ["on", "standing on", "in"], "gold": "running on", "seconds": 0.8, "error": null}
+{"item_id": "psg_2329834__parking_meter_1__car_1", "picks": ["in", "beside", "parked on"], "gold": "beside", "seconds": 0.9, "error": null}
+{"item_id": "psg_2330047__cat_1__dirt_merged_1", "picks": ["lying on", "on", "in"], "gold": "lying on", "seconds": 0.7, "error": null}
+{"item_id": "psg_2330048__curtain_1__wall_other_merged_1", "picks": ["hanging from", "beside", "in front of"], "gold": "attached to", "seconds": 0.8, "error": null}
+{"item_id": "psg_2330122__person_6__chair_1", "picks": ["lying on", "sitting on", "on"], "gold": "lying on", "seconds": 1.4, "error": null}
+{"item_id": "psg_2330354__person_1__sea_1", "picks": ["in", "lying on", "on"], "gold": "in", "seconds": 0.8, "error": null}
+{"item_id": "psg_2330354__person_2__surfboard_1", "picks": ["lying on", "on", "carrying"], "gold": "lying on", "seconds": 0.9, "error": null}
+{"item_id": "psg_2330400__person_2__snow_1", "picks": ["jumping over", "flying over", "in"], "gold": "jumping over", "seconds": 0.9, "error": null}
+{"item_id": "psg_2330458__cardboard_1__bed_1", "picks": ["beside", "in front of", "leaning on"], "gold": "beside", "seconds": 1.0, "error": null}
+{"item_id": "psg_2330550__pavement_merged_1__wall_other_merged_1", "picks": ["on", "beside", "in front of"], "gold": "attached to", "seconds": 0.8, "error": null}
+{"item_id": "psg_2330550__suitcase_1__wall_other_merged_1", "picks": ["on", "beside", "in front of"], "gold": "attached to", "seconds": 0.8, "error": null}
+{"item_id": "psg_2330556__zebra_7__grass_merged_1", "picks": ["standing on", "walking on", "running on"], "gold": "running on", "seconds": 1.0, "error": null}
+{"item_id": "psg_2330610__truck_1__house_1", "picks": ["in", "beside", "on"], "gold": "in front of", "seconds": 0.8, "error": null}
+{"item_id": "psg_2331151__sky_other_merged_1__truck_1", "picks": ["in", "on", "beside"], "gold": "attached to", "seconds": 0.9, "error": null}
+{"item_id": "psg_2331166__bicycle_5__pavement_merged_1", "picks": ["parked on", "beside", "on"], "gold": "parked on", "seconds": 1.4, "error": null}
+{"item_id": "psg_2331410__toilet_2__floor_other_merged_1", "picks": ["sitting on", "on", "beside"], "gold": "on", "seconds": 1.0, "error": null}
+{"item_id": "psg_2331995__person_3__pavement_merged_1", "picks": ["standing on", "walking on", "on"], "gold": "standing on", "seconds": 0.9, "error": null}
+{"item_id": "psg_2332016__person_10__airplane_1", "picks": ["in", "standing on", "parked on"], "gold": "walking on", "seconds": 1.0, "error": null}

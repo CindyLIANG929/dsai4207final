@@ -1,0 +1,9 @@
+{
+  "name": "psg400",
+  "scenes": 400,
+  "objects": 5152,
+  "relations": 2645,
+  "spatial_relations": 2192,
+  "action_relations": 453,
+  "scenes_file": "data/psg400/scenes.jsonl"
+}

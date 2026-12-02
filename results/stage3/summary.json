@@ -1,0 +1,56 @@
+{
+  "bbox": {
+    "contact_at": {
+      "n": 8,
+      "direct": 0.125,
+      "hybrid": 1.0
+    },
+    "diff_ids": {
+      "n": 8,
+      "direct": 0.375,
+      "hybrid": 1.0
+    },
+    "fill_at": {
+      "n": 8,
+      "direct": 0.0,
+      "hybrid": 0.75
+    },
+    "state_at": {
+      "n": 8,
+      "direct": 0.375,
+      "hybrid": 0.75
+    },
+    "layer_changed": {
+      "n": 8,
+      "direct": 0.625,
+      "hybrid": 1.0
+    }
+  },
+  "mask": {
+    "contact_at": {
+      "n": 8,
+      "direct": 0.25,
+      "hybrid": 0.875
+    },
+    "diff_ids": {
+      "n": 8,
+      "direct": 0.25,
+      "hybrid": 1.0
+    },
+    "fill_at": {
+      "n": 8,
+      "direct": 0.0,
+      "hybrid": 0.75
+    },
+    "state_at": {
+      "n": 8,
+      "direct": 0.375,
+      "hybrid": 0.75
+    },
+    "layer_changed": {
+      "n": 8,
+      "direct": 0.5,
+      "hybrid": 1.0
+    }
+  }
+}

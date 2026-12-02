@@ -1,0 +1,10 @@
+{"item_id": "psg_1159699__above__01", "condition": "bbox", "gold": "over", "pred": "standing on", "error": null}
+{"item_id": "psg_2320491__above__17", "condition": "bbox", "gold": "flying over", "pred": "flying over", "error": null}
+{"item_id": "psg_2322038__above__24", "condition": "bbox", "gold": "jumping over", "pred": "in", "error": null}
+{"item_id": "psg_2330458__beside__01", "condition": "bbox", "gold": "beside", "pred": "beside", "error": null}
+{"item_id": "psg_1593095__front__01", "condition": "bbox", "gold": "in front of", "pred": "in front of", "error": null}
+{"item_id": "psg_2321981__overlap__01", "condition": "bbox", "gold": "in", "pred": "in", "error": null}
+{"item_id": "psg_2322560__overlap__02", "condition": "bbox", "gold": "standing on", "pred": "beside", "error": null}
+{"item_id": "psg_2316353__overlap__03", "condition": "bbox", "gold": "on", "pred": "on", "error": null}
+{"item_id": "psg_2328803__overlap__04", "condition": "bbox", "gold": "driving on", "pred": "on", "error": null}
+{"item_id": "psg_2326314__overlap__05", "condition": "bbox", "gold": "attached to", "pred": "on", "error": null}

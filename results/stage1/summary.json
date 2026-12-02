@@ -1,0 +1,56 @@
+{
+  "bbox__direct": {
+    "exact": 0.1852,
+    "family": 0.2963,
+    "layout": 0.5926,
+    "n": 54
+  },
+  "bbox__hint": {
+    "exact": 0.0926,
+    "family": 0.2037,
+    "layout": 0.3704,
+    "n": 54
+  },
+  "bbox__rule": {
+    "exact": 0.037,
+    "family": 0.1481,
+    "layout": 0.5741,
+    "n": 54
+  },
+  "mask__direct": {
+    "exact": 0.1481,
+    "family": 0.2407,
+    "layout": 0.5556,
+    "n": 54
+  },
+  "mask__hint": {
+    "exact": 0.0926,
+    "family": 0.2037,
+    "layout": 0.2778,
+    "n": 54
+  },
+  "mask__rule": {
+    "exact": 0.037,
+    "family": 0.1481,
+    "layout": 0.5556,
+    "n": 54
+  },
+  "summary__direct": {
+    "exact": 0.1481,
+    "family": 0.2593,
+    "layout": 0.5926,
+    "n": 54
+  },
+  "summary__hint": {
+    "exact": 0.0741,
+    "family": 0.1852,
+    "layout": 0.3704,
+    "n": 54
+  },
+  "summary__rule": {
+    "exact": 0.037,
+    "family": 0.1481,
+    "layout": 0.5741,
+    "n": 54
+  }
+}

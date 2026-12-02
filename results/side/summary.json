@@ -1,0 +1,22 @@
+{
+  "bbox": {
+    "n": 40,
+    "accuracy": 0.875
+  },
+  "mask": {
+    "n": 39,
+    "accuracy": 0.8462
+  },
+  "summary": {
+    "n": 40,
+    "accuracy": 0.925
+  },
+  "labels": {
+    "n": 40,
+    "accuracy": 0.525
+  },
+  "rule": {
+    "n": 40,
+    "accuracy": 1.0
+  }
+}

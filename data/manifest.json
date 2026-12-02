@@ -1,0 +1,15 @@
+{
+  "source_project": "C:\\Users\\Lenovo\\Desktop\\grpprojectnewnew",
+  "source_file": "C:\\Users\\Lenovo\\Desktop\\grpprojectnewnew\\data\\processed\\scenes.jsonl",
+  "source_file_sha256": "239dd86544e6b62a773d6680c9c009a57d3072a0d455f25bbfb4e2692f106c35",
+  "scenes": 40,
+  "objects": 442,
+  "official_relations": 262,
+  "masks": 40,
+  "files_copied": 80,
+  "upstream": {
+    "dataset": "PSG (Panoptic Scene Graph Generation)",
+    "mirror": "wliafe/PSG validation split = official test split",
+    "paper": "https://arxiv.org/abs/2207.11247"
+  }
+}

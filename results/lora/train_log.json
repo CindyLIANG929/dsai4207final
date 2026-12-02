@@ -1,0 +1,12 @@
+{
+  "epochs": 1,
+  "steps": 121,
+  "final_train_loss": 0.009,
+  "dev_acc": 0.5294117647058824,
+  "dev_n": 51,
+  "lr": 0.0002,
+  "r": 16,
+  "batch": 1,
+  "accum": 8,
+  "note": "dev 在训练时用的生成没加 assistant 前缀，0.0% 是解析失败；这是修复后的复评"
+}

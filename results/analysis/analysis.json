@@ -1,0 +1,613 @@
+{
+  "conditions": {
+    "bbox": {
+      "n": 352,
+      "correct": 181,
+      "accuracy": 0.5142,
+      "mean_prompt_tokens": 531.8,
+      "tokens_per_correct": 1034.2,
+      "abstain_rate": 0.1761,
+      "fill_at_one_rate": 1.0
+    },
+    "bbox__tool": {
+      "n": 24,
+      "correct": 14,
+      "accuracy": 0.5833,
+      "mean_prompt_tokens": 689.5,
+      "tokens_per_correct": 1182.1,
+      "abstain_rate": 0.0,
+      "fill_at_one_rate": 1.0
+    },
+    "mask": {
+      "n": 352,
+      "correct": 190,
+      "accuracy": 0.5398,
+      "mean_prompt_tokens": 2576.8,
+      "tokens_per_correct": 4773.9,
+      "abstain_rate": 0.1449,
+      "fill_at_one_rate": 0.9
+    },
+    "mask__tool": {
+      "n": 24,
+      "correct": 19,
+      "accuracy": 0.7917,
+      "mean_prompt_tokens": 2905.8,
+      "tokens_per_correct": 3670.5,
+      "abstain_rate": 0.0,
+      "fill_at_one_rate": 0.0
+    },
+    "pixels": {
+      "n": 352,
+      "correct": 117,
+      "accuracy": 0.3324,
+      "mean_prompt_tokens": 595.4,
+      "tokens_per_correct": 1791.2,
+      "abstain_rate": 0.0824,
+      "fill_at_one_rate": 0.8
+    },
+    "summary": {
+      "n": 352,
+      "correct": 256,
+      "accuracy": 0.7273,
+      "mean_prompt_tokens": 890.7,
+      "tokens_per_correct": 1224.7,
+      "abstain_rate": 0.1506,
+      "fill_at_one_rate": 0.0
+    },
+    "summary__tool": {
+      "n": 24,
+      "correct": 17,
+      "accuracy": 0.7083,
+      "mean_prompt_tokens": 1066.0,
+      "tokens_per_correct": 1505.0,
+      "abstain_rate": 0.125,
+      "fill_at_one_rate": 0.0
+    }
+  },
+  "faithfulness": {
+    "bbox": {
+      "area_compare": {
+        "faithful": 1
+      },
+      "components": {
+        "faithful": 14
+      },
+      "contact": {
+        "faithful": 8,
+        "neither": 4,
+        "abstained_or_missing": 1
+      },
+      "contact_at": {
+        "abstained_or_missing": 3
+      },
+      "enclosure": {
+        "faithful": 2,
+        "neither": 2
+      },
+      "fill": {
+        "faithful": 30
+      },
+      "fill_at": {
+        "faithful": 24
+      },
+      "state_at": {
+        "neither": 2
+      }
+    },
+    "bbox__tool": {},
+    "mask": {
+      "components": {
+        "faithful": 13,
+        "neither": 1
+      },
+      "contact": {
+        "faithful": 4,
+        "neither": 2
+      },
+      "contact_at": {
+        "faithful": 1,
+        "abstained_or_missing": 2,
+        "neither": 1
+      },
+      "enclosure": {
+        "faithful": 1
+      },
+      "fill": {
+        "neither": 17,
+        "faithful": 1
+      },
+      "fill_at": {
+        "neither": 20
+      },
+      "state_at": {
+        "neither": 2
+      }
+    },
+    "mask__tool": {},
+    "pixels": {},
+    "summary": {
+      "contact": {
+        "faithful": 6,
+        "neither": 7
+      },
+      "contact_at": {
+        "abstained_or_missing": 2,
+        "neither": 1
+      },
+      "enclosure": {
+        "neither": 11,
+        "faithful": 6
+      },
+      "fill_at": {
+        "faithful": 6
+      },
+      "state_at": {
+        "neither": 2
+      }
+    },
+    "summary__tool": {}
+  },
+  "error_profile": {
+    "bbox": {
+      "area_compare": {
+        "correct": 25,
+        "wrong": 5
+      },
+      "bbox_state": {
+        "correct": 30
+      },
+      "box_overlap": {
+        "correct": 10,
+        "wrong": 12
+      },
+      "components": {
+        "correct": 16,
+        "wrong": 14
+      },
+      "contact": {
+        "abstain_wrong": 4,
+        "wrong": 13,
+        "correct": 13
+      },
+      "contact_at": {
+        "abstain_wrong": 20,
+        "correct": 3,
+        "wrong": 1
+      },
+      "diff_ids": {
+        "correct": 10,
+        "wrong": 14
+      },
+      "enclosure": {
+        "correct": 19,
+        "wrong": 9,
+        "abstain_wrong": 2
+      },
+      "fill": {
+        "wrong": 30
+      },
+      "fill_at": {
+        "wrong": 24
+      },
+      "layer_changed": {
+        "correct": 17,
+        "abstain_wrong": 7
+      },
+      "occlusion": {
+        "correct": 29,
+        "wrong": 1
+      },
+      "state_at": {
+        "correct": 9,
+        "wrong": 15
+      }
+    },
+    "bbox__tool": {
+      "area_compare": {
+        "correct": 3
+      },
+      "bbox_state": {
+        "correct": 3
+      },
+      "box_overlap": {
+        "correct": 3
+      },
+      "components": {
+        "wrong": 3
+      },
+      "contact": {
+        "correct": 2,
+        "wrong": 1
+      },
+      "enclosure": {
+        "correct": 3
+      },
+      "fill": {
+        "wrong": 3
+      },
+      "occlusion": {
+        "wrong": 3
+      }
+    },
+    "mask": {
+      "area_compare": {
+        "correct": 24,
+        "wrong": 6
+      },
+      "bbox_state": {
+        "correct": 30
+      },
+      "box_overlap": {
+        "correct": 10,
+        "wrong": 12
+      },
+      "components": {
+        "correct": 16,
+        "wrong": 14
+      },
+      "contact": {
+        "wrong": 12,
+        "correct": 17,
+        "abstain_wrong": 1
+      },
+      "contact_at": {
+        "abstain_wrong": 12,
+        "correct": 8,
+        "wrong": 4
+      },
+      "diff_ids": {
+        "correct": 8,
+        "wrong": 16
+      },
+      "enclosure": {
+        "correct": 22,
+        "wrong": 8
+      },
+      "fill": {
+        "wrong": 30
+      },
+      "fill_at": {
+        "wrong": 24
+      },
+      "layer_changed": {
+        "wrong": 2,
+        "correct": 14,
+        "abstain_wrong": 8
+      },
+      "occlusion": {
+        "correct": 30
+      },
+      "state_at": {
+        "correct": 11,
+        "wrong": 13
+      }
+    },
+    "mask__tool": {
+      "area_compare": {
+        "correct": 3
+      },
+      "bbox_state": {
+        "correct": 3
+      },
+      "box_overlap": {
+        "correct": 3
+      },
+      "components": {
+        "correct": 3
+      },
+      "contact": {
+        "correct": 3
+      },
+      "enclosure": {
+        "correct": 3
+      },
+      "fill": {
+        "wrong": 2,
+        "correct": 1
+      },
+      "occlusion": {
+        "wrong": 3
+      }
+    },
+    "pixels": {
+      "area_compare": {
+        "correct": 18,
+        "wrong": 12
+      },
+      "bbox_state": {
+        "wrong": 30
+      },
+      "box_overlap": {
+        "wrong": 15,
+        "correct": 3,
+        "abstain_wrong": 4
+      },
+      "components": {
+        "correct": 13,
+        "wrong": 17
+      },
+      "contact": {
+        "wrong": 9,
+        "correct": 21
+      },
+      "contact_at": {
+        "wrong": 2,
+        "abstain_wrong": 20,
+        "correct": 2
+      },
+      "diff_ids": {
+        "correct": 9,
+        "wrong": 15
+      },
+      "enclosure": {
+        "correct": 23,
+        "wrong": 6,
+        "abstain_wrong": 1
+      },
+      "fill": {
+        "wrong": 30
+      },
+      "fill_at": {
+        "wrong": 24
+      },
+      "layer_changed": {
+        "correct": 24
+      },
+      "occlusion": {
+        "wrong": 26,
+        "correct": 4
+      },
+      "state_at": {
+        "wrong": 24
+      }
+    },
+    "summary": {
+      "area_compare": {
+        "correct": 28,
+        "wrong": 2
+      },
+      "bbox_state": {
+        "correct": 30
+      },
+      "box_overlap": {
+        "wrong": 10,
+        "correct": 12
+      },
+      "components": {
+        "correct": 30
+      },
+      "contact": {
+        "abstain_wrong": 1,
+        "wrong": 12,
+        "correct": 17
+      },
+      "contact_at": {
+        "abstain_wrong": 14,
+        "correct": 7,
+        "wrong": 3
+      },
+      "diff_ids": {
+        "correct": 10,
+        "wrong": 14
+      },
+      "enclosure": {
+        "correct": 19,
+        "wrong": 11
+      },
+      "fill": {
+        "correct": 30
+      },
+      "fill_at": {
+        "wrong": 6,
+        "correct": 18
+      },
+      "layer_changed": {
+        "correct": 16,
+        "abstain_wrong": 8
+      },
+      "occlusion": {
+        "correct": 30
+      },
+      "state_at": {
+        "correct": 9,
+        "wrong": 15
+      }
+    },
+    "summary__tool": {
+      "area_compare": {
+        "correct": 3
+      },
+      "bbox_state": {
+        "correct": 3
+      },
+      "box_overlap": {
+        "correct": 3
+      },
+      "components": {
+        "correct": 3
+      },
+      "contact": {
+        "correct": 2,
+        "wrong": 1
+      },
+      "enclosure": {
+        "abstain_wrong": 3
+      },
+      "fill": {
+        "correct": 3
+      },
+      "occlusion": {
+        "wrong": 3
+      }
+    }
+  },
+  "response_bias": {
+    "bbox": {
+      "contact": {
+        "n": 26,
+        "yes_rate": 0.5769,
+        "gold_yes_rate": 0.4615
+      },
+      "enclosure": {
+        "n": 28,
+        "yes_rate": 0.4286,
+        "gold_yes_rate": 0.4643
+      },
+      "box_overlap": {
+        "n": 22,
+        "yes_rate": 0.1364,
+        "gold_yes_rate": 0.6818
+      }
+    },
+    "bbox__tool": {
+      "contact": {
+        "n": 3,
+        "yes_rate": 1.0,
+        "gold_yes_rate": 0.6667
+      },
+      "enclosure": {
+        "n": 3,
+        "yes_rate": 1.0,
+        "gold_yes_rate": 1.0
+      },
+      "box_overlap": {
+        "n": 3,
+        "yes_rate": 0.6667,
+        "gold_yes_rate": 0.6667
+      }
+    },
+    "mask": {
+      "contact": {
+        "n": 29,
+        "yes_rate": 0.4138,
+        "gold_yes_rate": 0.4828
+      },
+      "enclosure": {
+        "n": 30,
+        "yes_rate": 0.4333,
+        "gold_yes_rate": 0.5
+      },
+      "box_overlap": {
+        "n": 22,
+        "yes_rate": 0.1364,
+        "gold_yes_rate": 0.6818
+      }
+    },
+    "mask__tool": {
+      "contact": {
+        "n": 3,
+        "yes_rate": 0.6667,
+        "gold_yes_rate": 0.6667
+      },
+      "enclosure": {
+        "n": 3,
+        "yes_rate": 1.0,
+        "gold_yes_rate": 1.0
+      },
+      "box_overlap": {
+        "n": 3,
+        "yes_rate": 0.6667,
+        "gold_yes_rate": 0.6667
+      }
+    },
+    "pixels": {
+      "contact": {
+        "n": 30,
+        "yes_rate": 0.4667,
+        "gold_yes_rate": 0.5
+      },
+      "enclosure": {
+        "n": 29,
+        "yes_rate": 0.3448,
+        "gold_yes_rate": 0.4828
+      },
+      "box_overlap": {
+        "n": 18,
+        "yes_rate": 0.1111,
+        "gold_yes_rate": 0.8333
+      }
+    },
+    "summary": {
+      "contact": {
+        "n": 29,
+        "yes_rate": 0.4828,
+        "gold_yes_rate": 0.4828
+      },
+      "enclosure": {
+        "n": 30,
+        "yes_rate": 0.4667,
+        "gold_yes_rate": 0.5
+      },
+      "box_overlap": {
+        "n": 22,
+        "yes_rate": 0.4091,
+        "gold_yes_rate": 0.6818
+      }
+    },
+    "summary__tool": {
+      "contact": {
+        "n": 3,
+        "yes_rate": 1.0,
+        "gold_yes_rate": 0.6667
+      },
+      "box_overlap": {
+        "n": 3,
+        "yes_rate": 0.6667,
+        "gold_yes_rate": 0.6667
+      }
+    }
+  },
+  "faithfulness_totals": {
+    "bbox": {
+      "representation_limited_items": 87,
+      "faithful_rate": 0.908,
+      "transcended_rate": 0.0,
+      "neither_rate": 0.092
+    },
+    "bbox__tool": {
+      "representation_limited_items": 0,
+      "faithful_rate": null,
+      "transcended_rate": null,
+      "neither_rate": null
+    },
+    "mask": {
+      "representation_limited_items": 63,
+      "faithful_rate": 0.3175,
+      "transcended_rate": 0.0,
+      "neither_rate": 0.6825
+    },
+    "mask__tool": {
+      "representation_limited_items": 0,
+      "faithful_rate": null,
+      "transcended_rate": null,
+      "neither_rate": null
+    },
+    "pixels": {
+      "representation_limited_items": 0,
+      "faithful_rate": null,
+      "transcended_rate": null,
+      "neither_rate": null
+    },
+    "summary": {
+      "representation_limited_items": 39,
+      "faithful_rate": 0.4615,
+      "transcended_rate": 0.0,
+      "neither_rate": 0.5385
+    },
+    "summary__tool": {
+      "representation_limited_items": 0,
+      "faithful_rate": null,
+      "transcended_rate": null,
+      "neither_rate": null
+    }
+  },
+  "prior_collapse": {
+    "bbox": 1.0,
+    "bbox__tool": 1.0,
+    "mask": 0.9,
+    "mask__tool": 0.0,
+    "pixels": 0.8,
+    "summary": 0.0,
+    "summary__tool": 0.0
+  }
+}

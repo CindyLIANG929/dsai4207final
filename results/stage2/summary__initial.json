@@ -1,0 +1,12 @@
+{
+  "bbox__direct": {
+    "n": 38,
+    "layout": 0.5,
+    "detected": null
+  },
+  "bbox__rule": {
+    "n": 38,
+    "layout": 0.8684,
+    "detected": null
+  }
+}

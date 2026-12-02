@@ -1,0 +1,129 @@
+<!doctype html><html lang='zh'><head><meta charset='utf-8'><style>
+:root { --ink:#0f172a; --muted:#64748b; --line:#e2e8f0; --bg:#f8fafc; --accent:#4f46e5; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--ink);
+  font: 15px/1.7 -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; }
+.page { max-width: 940px; margin: 0 auto; padding: 40px 28px 80px; }
+h1 { font-size: 27px; line-height:1.3; margin: 0 0 8px; letter-spacing:-.01em; }
+h2 { font-size: 19px; margin: 38px 0 12px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+h3 { font-size: 15.5px; margin: 24px 0 8px; color:#334155; }
+p { margin: 10px 0; }
+ul, ol { padding-left: 22px; margin: 10px 0; }
+li { margin: 5px 0; }
+table { border-collapse: collapse; width: 100%; margin: 14px 0; font-size: 13.5px; background:#fff;
+  border:1px solid var(--line); border-radius:8px; overflow:hidden; }
+th { background:#f1f5f9; text-align:left; font-weight:600; }
+th, td { padding: 8px 10px; border-bottom: 1px solid var(--line); }
+tr:last-child td { border-bottom: none; }
+code { background:#eef2ff; color:#3730a3; padding:1px 5px; border-radius:4px; font-size:12.5px; }
+pre { background:#0f172a; color:#e2e8f0; padding:14px 16px; border-radius:8px; overflow-x:auto;
+  font-size:12.5px; line-height:1.6; }
+pre code { background:none; color:inherit; padding:0; }
+img { max-width:100%; height:auto; display:block; margin:14px auto; border-radius:8px; }
+strong { color:#111827; }
+</style></head><body><div class='page'><h1>LLM 的空间关系能力：三个层次、一条规则</h1>
+<p>PSG 400 场景 · 位置轴 300 对 / 谓词轴 260 对 · qwen3.5:9b 零样本 · 位置轴 208 对全定义</p>
+<h2>一句话结论</h2>
+<p><strong>模型能读、能抄，但不会主动去比。</strong> 位置判断上，它自己做五道比较只有 14.9%，把差值算好递给它就升到 69.2%，直接把五个布尔当答案给它则是 83.7%。谓词命名是另一回事：20 个谓词、常数基线 5.8%，只给坐标 31.9%，加上原图升到 43.8%——<strong>图的用处在这里，不在位置判断上。</strong> 时序轴是同一件事的第三次出现：给了编辑日志，变化题仍停在 25% 的机会线（26.5%），把算好的状态直接给它才跳到 53.3%。</p>
+<h2>结果总表</h2>
+<table><thead><tr><th>轴</th><th>问的问题</th><th>n</th><th>主指标</th><th>关键对比</th><th>结论</th></tr></thead><tbody><tr><td>位置</td><td>会不会自己比较两个框</td><td>208（全定义）</td><td>五字段全对 %</td><td><code>bbox</code> 14.9 → <code>bbox_diff</code> 69.2 → <code>given</code> 83.7</td><td>会算，但默认不比</td></tr><tr><td>谓词</td><td>命名关系需要什么证据</td><td>260</td><td>准确率 %（常数基线 5.8%）</td><td><code>bbox</code> 31.9 → <code>img_bbox</code> 43.8（配对 p=0.0001）；检索/定义等六种改法均无提升</td><td>图有用；检索救不了</td></tr><tr><td>时序</td><td>日志能不能替代状态计算</td><td>102 变化 + 102 未变</td><td>变化题宏准确率 %（机会 25%）</td><td><code>initial</code> 25.1 → <code>traj</code> 26.5 → <code>final</code> 53.3</td><td>日志不触发状态更新</td></tr></tbody></table>
+<h2>设计与口径</h2>
+<table><thead><tr><th>项</th><th>设定</th></tr></thead><tbody><tr><td>场景</td><td>PSG validation 前 400 条（按 parquet 顺序，非随机抽样）</td></tr><tr><td>题</td><td>位置轴 300 对、谓词轴 260 对，每对只出现一次；PSG 允许多谓词的 pair 只保留首条</td></tr><tr><td>模型</td><td>qwen3.5:9b，temperature 0，seed 4207；num_ctx 2048（位置轴）/ 4096（谓词轴、时序轴）</td></tr><tr><td>位置轴</td><td>5 个布尔，按定义域分别计分（x 轴 209 条，全定义 208 条）</td></tr><tr><td>谓词轴</td><td>52 词表强制单选；测试集只有 20 个谓词、最大类占 5.8%，所以常数答案的基线是这个数，不是 1/52=1.9%</td></tr><tr><td>统计</td><td>Wilson 95% 区间；配对 McNemar（精确）；跨条件 Holm 校正；类别不平衡时报宏平均</td></tr></tbody></table>
+<h3>统计口径速查</h3>
+<table><thead><tr><th>要回答的问题</th><th>用什么</th><th>为什么用它</th></tr></thead><tbody><tr><td>单个条件的准确率是多少</td><td>准确率 + Wilson 95% 区间</td><td>小样本下比正态近似稳，区间不会越出 [0,1]</td></tr><tr><td>A 比 B 好吗</td><td>同一批题的配对 McNemar（精确）</td><td>只统计「A 对 B 错」与「B 对 A 错」的翻转题，不受整体难度影响</td></tr><tr><td>同时比很多条件会不会碰运气</td><td>Holm 校正</td><td>位置轴一次比 3 个条件、谓词轴 1 个；校正后仍显著才叫显著</td></tr><tr><td>高频类会不会把分数撑起来</td><td>常数基线 + macro-F1 / mR</td><td>谓词轴最大类只占 5.8%，但时序轴 <code>above</code> 占 46%，不报宏平均会被常数答案骗</td></tr><tr><td>有些题本身没有正确答案</td><td>良定义子集</td><td>两框 x 跨度相同或互相包含时 left/right 无定义，主表只算 208/300</td></tr><tr><td>训练/测试会不会串味</td><td>按场景分组切分（GroupKFold）</td><td>同场景物体高度相似，按 pair 随机切会把准确率抬高 10 点以上</td></tr></tbody></table>
+<p>下面关键结论都附了 n、区间和检验；样品太小（如 n=12 的思考探针）只作方向证据，会明确标注。</p>
+<h2>轴一：位置关系（有精确规则）</h2>
+<p><img alt='三段分解' src='figures/v2_decomposition.png'></p>
+<p><img alt='单字段与联合' src='figures/v2_fields.png'></p>
+<table><thead><tr><th>条件</th><th>n</th><th>五字段全对 %</th><th>95% CI</th><th>Δ [95% CI]</th><th>p_holm</th></tr></thead><tbody><tr><td><code>bbox</code></td><td>208</td><td>14.9</td><td>10.7–20.4</td><td>+0.0 [+0,+0]</td><td>1.000</td></tr><tr><td><code>crop</code></td><td>208</td><td>30.3</td><td>24.4–36.8</td><td>+15.4 [+8,+23]</td><td>0.000*</td></tr><tr><td><code>bbox_diff</code></td><td>208</td><td>69.2</td><td>62.7–75.1</td><td>+54.3 [+47,+61]</td><td>0.000*</td></tr><tr><td><code>given</code></td><td>208</td><td>83.7</td><td>78.0–88.1</td><td>+68.8 [+62,+75]</td><td>0.000*</td></tr></tbody></table>
+<h3>单字段 vs 五字段联合</h3>
+<table><thead><tr><th>条件</th><th>x 字段 %</th><th>y 字段 %</th><th>overlap %</th><th>单字段均值 %</th><th>五字段联合 %</th><th>n</th></tr></thead><tbody><tr><td><code>bbox</code></td><td>51.2</td><td>58.1</td><td>78.7</td><td>62.6</td><td>14.9</td><td>208</td></tr><tr><td><code>crop</code></td><td>64.6</td><td>57.4</td><td>91.7</td><td>71.2</td><td>30.3</td><td>208</td></tr><tr><td><code>bbox_diff</code></td><td>94.3</td><td>77.5</td><td>98.3</td><td>90.0</td><td>69.2</td><td>208</td></tr><tr><td><code>given</code></td><td>89.5</td><td>97.7</td><td>97.3</td><td>94.8</td><td>83.7</td><td>208</td></tr></tbody></table>
+<p>五个布尔一起答要求五次判断都成立，任何一次滑掉就归零；同样的证据分开问，单字段准确率高出 30–55 点。<strong>这是问法问题，不是能力问题。</strong></p>
+<h2>轴二：具体谓词（无语义规则）</h2>
+<table><thead><tr><th>条件</th><th>n</th><th>精确 %</th><th>多数类基线 %</th><th>macro-F1</th><th>Δ vs bbox</th><th>p_holm</th></tr></thead><tbody><tr><td><code>bbox</code></td><td>260</td><td>31.9</td><td>5.8</td><td>—</td><td>+0.0</td><td>1.000</td></tr><tr><td><code>img_bbox</code></td><td>260</td><td>43.8</td><td>5.8</td><td>0.307</td><td>+11.9</td><td>0.000*</td></tr></tbody></table>
+<p>（下表按 <code>img_bbox</code> 统计）测试集只有 20 个不同谓词，最大类占 5.8%。所以「52 类、机会 1.9%」是错的，本文所有比较都对常数多数类基线。macro-F1 用来检查是否只会在多数类上刷分。</p>
+<p><img alt='谓词轴' src='figures/v2_predicate.png'></p>
+<h3>按 PSG 口径重算：任一合法谓词命中即算对</h3>
+<p>PSG 的关系标注是一对多的（<code>on</code> 与 <code>standing on</code> 同时成立），官方三元组 recall 协议里命中任一官方标注就算对。旧报告按单标签打分，<strong>比原论文更严</strong>。同一批预测重算四个口径（都在空间谓词域内，宏指标才有意义）：</p>
+<table><thead><tr><th>口径</th><th>bbox</th><th>img_bbox</th><th>说明</th></tr></thead><tbody><tr><td>strict（单标签）</td><td>31.9</td><td>43.8</td><td>只认保留的那一个标签</td></tr><tr><td><strong>any-of（空间谓词内）</strong></td><td>32.3</td><td>44.2</td><td>命中该对任一空间标注即算对</td></tr><tr><td>set-F1</td><td>0.321</td><td>0.441</td><td>多标签精确率/召回率的调和平均</td></tr><tr><td>mR（逐谓词召回均值）</td><td>0.293</td><td>0.436</td><td>PSG 论文用来抵消类别不平衡的宏指标</td></tr></tbody></table>
+<p>测试集里有 <strong>2/260</strong> 对带多个空间谓词，所以空间口径的 any-of 只值 +0.4 点。若按 PSG 官方三元组协议，把 <code>looking at</code> / <code>holding</code> 这类动作标注也算命中，则是 32.7 / 45.4（13/260 对同时带动作标签）。配对检验在两种口径下完全一致（img 独对 49 / bbox 独对 16，p=0.0001）。</p>
+<p><strong>换口径不是为了把数字变好看，是为了可比性。</strong> 顺带一个信号：<code>bbox</code> 的 mR 比准确率低 2.6 点，<code>img_bbox</code> 只低 0.2 点——给图不光抬高总体，还把长尾拉平了一点。这正是 PSG 论文坚持报宏指标的原因：只看总体准确率会把「只在高频类上变好」误读成全面变好。</p>
+<h3>按 PSG 的 R@K 报告：给三次机会能到 62%</h3>
+<p>PSG 的关系任务报排序指标（R@20/50/100），因为预测器输出的是候选列表。零样本 JSON 只给一个答案，所以这里让它给三个并排序：</p>
+<table><thead><tr><th>指标</th><th>数值</th><th>95% CI</th><th>含义</th></tr></thead><tbody><tr><td>R@1</td><td>37.3</td><td>31.7–43.3</td><td>第一个就中</td></tr><tr><td>R@2</td><td>52.3</td><td>46.2–58.3</td><td>前两个之一</td></tr><tr><td>R@3</td><td>62.3</td><td>56.3–68.0</td><td>前三个之一</td></tr></tbody></table>
+<p>R@1（37.3）低于单答口径的 43.8——不是指标问题，是问法问题：让它排三个，它就把第一个当成「最可能之一」而不是「就是它」。这和全篇的模式一致：<strong>逼它只答一个，它反而更准。</strong></p>
+<p>下游允许三个候选时，62.3 才是可用数字；只允许一个时，用单答的那个数。</p>
+<h3>候选从 52 缩到 8：同一批 10 题上 5/10 → 7/10</h3>
+<p>旧版把「52 选 1 的 32.6%（260 题）」和「8 选 1 的 70%（10 题）」并排，读成「候选变少、准确率翻倍」。两个数来自不同的题，差值里混着样本差异。这一版把 52 选 1 重算在这同样的 10 题上：</p>
+<table><thead><tr><th>设置</th><th>命中</th><th>准确率 %</th><th>每题耗时</th></tr></thead><tbody><tr><td>52 选 1，不给图</td><td>5/10</td><td>50.0</td><td>~1 s</td></tr><tr><td>52 选 1，给图</td><td>5/10</td><td>50.0</td><td>~3 s</td></tr><tr><td><strong>8 选 1，不给图</strong></td><td><strong>7/10</strong></td><td><strong>70.0</strong></td><td><strong>0.3 s</strong></td></tr><tr><td>8 选 1，开思考</td><td>5/10</td><td>50.0</td><td>213 s</td></tr></tbody></table>
+<p>同一批题、同一份证据：8 独对 2 题、52 独对 0 题（精确 McNemar p=0.50）。方向一致，但 n=10，<strong>不支持「准确率翻倍」这种说法</strong>；能说的是把候选缩到 8 个在这个小样本上不掉分、延迟更低。</p>
+<p>开思考没有收益，反而更差：5/10 对不思考的 7/10，其中 3 题因思考占满上下文没有输出（有答案时 5/7）。代价是每题 213 秒。<strong>在本机上，思考模式对谓词选择是净损失。</strong></p>
+<h3>六组对照都没能把 43.8% 抬上去</h3>
+<p>针对「词表太大」「不懂 PSG 的标注习惯」「缺少同分布先例」三种猜测，各做对照：同 260 题、同证据、同模型，配对比较。最后一组把先例从文字升级成<strong>像素</strong>（检索 3 张相似 crop 连同其标签一起附图）。</p>
+<table><thead><tr><th>干预</th><th>做法</th><th>准确率 %</th><th>相对基线</th><th>配对</th></tr></thead><tbody><tr><td>候选裁剪</td><td>模型自报 top-3 + 按频次补到 8，只在这 8 个里选</td><td>36.9</td><td>-6.9 点</td><td>+13/-31，p=0.0096</td></tr><tr><td>同上，打乱列表</td><td>消除位置偏置的对照</td><td>38.1</td><td>-5.8 点</td><td>+16/-31，p=0.0400</td></tr><tr><td>判别线索</td><td>52 词表 + 每类一句「看到什么选它」</td><td>44.6</td><td>+0.8 点</td><td>+12/-10，p=0.83</td></tr><tr><td>检索先例（文本 RAG）</td><td>从<strong>其他场景</strong>检索 5 对相似物体及其 PSG 标注，作为文字先例塞进提示词</td><td>44.6</td><td>+0.8 点</td><td>+21/-19，p=0.87</td></tr><tr><td>视觉 RAG（k=3）</td><td>检索 3 张最相似的 pair crop，连同其 PSG 标签一起作为附图</td><td>40.0</td><td>-3.8 点</td><td>+9/-19，p=0.087</td></tr><tr><td>视觉 RAG（k=1）</td><td>同上，只给 1 张（减少互相矛盾的参考）</td><td>38.8</td><td>-5.0 点</td><td>+12/-25，p=0.047</td></tr></tbody></table>
+<p><strong>裁剪为什么反而更差</strong>：列表召回 76.9%（200/260 含 gold），但在含 gold 的这些题上，重选只对 48.0%，而同一批题不裁剪是 54.0%。它不是在 8 个里挑得更准，而是把「词表外还能蒙对」的路堵死了；打乱顺序只回升 +1.2 点，说明问题不在位置偏置，在列表质量本身。</p>
+<p><strong>线索为什么没用</strong>：它确实让答案更具体（泛词占比 53.1% → 46.5%），但多出来的具体化错误抵消了收益，净值 116/260、p=0.83。</p>
+<p><strong>RAG 为什么也几乎没用</strong>：检索到的先例只有 28.8% 被模型照用（75/260），它把先例当弱证据。而且效果取决于检索一致性：先例里有 ≥60% 同一个标签时（n=145），46.2% → 49.0%；先例互相矛盾时（n=115），40.9% → 39.1%，反而更差，两边抵消。所以就算把检索做得更准，上限也只是「高一致性子集 +3 点」的量级，不是 +10。</p>
+<p><strong>视觉检索为什么也失败</strong>：模型确实会照抄参考标签——k=1 有 14.6%、k=3 有 32.7% 的答案就是某张参考图的标签；但检索到的 top-1 邻居只有 11.9% 的标签是对的。CLIP 相似度找的是「长得像」，不是「关系同类」——抄一个 12% 正确的邻居，比不看更差。k 从 3 减到 1 也没救回来：40.0%（k=3）与 38.8%（k=1）都低于基线，且 k 越大抄得越多。</p>
+<p><strong>结论</strong>：六组对照（缩候选、给定义、给文本先例、给视觉先例）全部无效，说明瓶颈不在词表大小、不在提示词措辞、也不在有没有先例，而在「看图判断细粒度状态」这一步本身。检索要有效，先得有一个标签准确的邻域——而 400 场景 / 2,056 对撑不起这样的邻域。下一步只有两条：换更强的视觉模型/微调，或者把不可判的类（<code>attached to</code>、<code>enclosing</code>）单列。</p>
+<h3>线性探针：信号在表征里，零样本已经吃到线性上限</h3>
+<p>把 400 场景里所有空间对（2,056 条）按场景分组，用冻结的 CLIP 图像特征 + 几何 + 物体类别训练逻辑回归，看这张图里到底有没有可读的谓词信号。</p>
+<table><thead><tr><th>模型</th><th>评测集</th><th>准确率 %</th><th>macro-F1</th></tr></thead><tbody><tr><td>常数答案</td><td>260 题</td><td>5.8</td><td>—</td></tr><tr><td>线性（训练 1,025 条）</td><td>260 题</td><td>33.5</td><td>0.249</td></tr><tr><td>线性（5 折按场景分组）</td><td>2056 条</td><td>41.4</td><td>0.255</td></tr><tr><td>非线性 MLP（同特征、同折）</td><td>2056 条</td><td>43.4</td><td>0.240</td></tr><tr><td><strong>LLM 零样本（<code>img_bbox</code>）</strong></td><td>260 题</td><td>43.8</td><td>0.307</td></tr></tbody></table>
+<p>读法：线性读出在自然分布上能到 41.4%、macro-F1 0.255，是常数基线的 7.2 倍——标签不是随机的，信号确实在视觉表征里。两个评测集分布不同（交叉验证是自然分布，260 题按谓词均衡），准确率不能直接相减；用 macro-F1 比较更稳：线性 0.255、LLM 0.307，差约 0.05。<strong>零样本提示词已经把表征里的大部分信号吃到了</strong>，继续改措辞不会有大幅提升。非线性头也没有更好（MLP 43.4%、macro-F1 0.240），说明冻结特征里几乎没有线性之外的空间——要再涨只能改表示或补知识。另外训练量也有影响：训练对从 1,025 增到 1,645（5 折），准确率从 33.5 升到 41.4，说明数据量仍是瓶颈之一——这也是微调唯一有把握的收益来源。</p>
+<p>按类取 <code>max(LLM, 线性)</code> 是 49.2%（+5.4 点），回收集中在 <code>over</code>（LLM 5 → 线性 12）、<code>driving on</code>（LLM 6 → 线性 9）、<code>enclosing</code>（LLM 1 → 线性 3）、<code>attached to</code>（LLM 0 → 线性 1）。这些是 LLM 输给一个笨线性模型的类，信息确实在，也是微调最可能拿回来的分；反过来 <code>lying on</code>（0/11）、<code>flying over</code>（0/10）线性读不出来而 LLM 有 73–80%，那是世界知识，微调时反而要防止把它冲掉。</p>
+<h3>小样本微调（3B LoRA）：+7.3 点，但尾部塌了</h3>
+<p>3B 视觉模型（Qwen2.5-VL-3B）在 974 对训练样本上做 4-bit LoRA（r=16、1 epoch、lr 2e-4），测试集 260 题按场景排除。因为 8GB 显存装不下「全物体列表 + 原图」的长序列，这条线改用紧凑证据（只给 A、B 两个框），R2 / R3 同输入，可比。</p>
+<table><thead><tr><th>行</th><th>模型</th><th>训练</th><th>输入</th><th>准确率 % [95% CI]</th><th>输出解析率</th></tr></thead><tbody><tr><td>R2</td><td>Qwen2.5-VL-3B</td><td>零样本</td><td>A/B 两框 + 图</td><td>22.3 [17.7–27.8]</td><td>86.2</td></tr><tr><td>R3</td><td>同上 + LoRA</td><td>974 对 / 1 epoch</td><td>同上</td><td>29.6 [24.4–35.4]</td><td>100.0</td></tr><tr><td>参考</td><td>qwen3.5:9b</td><td>零样本</td><td>全物体 + 原图</td><td>43.8</td><td>100</td></tr></tbody></table>
+<p>配对（n=260）：R3 独对 49 / R2 独对 30，<strong>McNemar p=0.0422</strong>。干净的结论只有这一条：同模型、同输入，只换权重，<strong>+7.3 点</strong>，输出合规率从 86.2% 升到 100.0%。</p>
+<p><strong>但提升不是均匀的</strong>：<code>beside</code> 2→14、<code>over</code> 0→9、<code>sitting on</code> 3→9、<code>driving on</code> 4→10 上去了；<code>in front of</code> 5→1、<code>on</code> 12→7、<code>lying on</code> 6→0、<code>flying over</code> 9→0 掉下来了。这是典型的<strong>学会标注约定、丢掉世界知识</strong>：<code>beside</code>/<code>over</code> 这种几何类可以靠标签分布学会，<code>flying over</code>/<code>lying on</code> 需要判断「是不是在飞/是不是躺着」，1 epoch、训练 loss 降到 0.01 就已经把它们冲掉了。</p>
+<p>dev（按自然分布，n=51）是 52.9%，测试集（按谓词均衡）只有 29.6%——差的这 23 点不是过拟合，是分布：dev 里 <code>on</code>/<code>beside</code> 占多数，正是微调学得最好的类。</p>
+<p>和 9B 的 43.8% 不能直接比：9B 看的是全物体列表 + 原图，R3 只给两个框（同一批题上 9B 对 114/260，R3 对 77/260）。能说的是：<strong>微调把一个小模型从「几乎不会」拉到「会用约定」，但没有补上感知</strong>。要缩小和 9B 的差距，下一步得做类别平衡采样、混入通用数据防遗忘，或直接训 9B（需云端）。</p>
+<h3>逐谓词（<code>img_bbox</code>）</h3>
+<table><thead><tr><th>谓词</th><th>命中</th><th>准确率 %</th></tr></thead><tbody><tr><td>attached to</td><td>0/15</td><td>0.0</td></tr><tr><td>beside</td><td>10/15</td><td>66.7</td></tr><tr><td>driving on</td><td>6/15</td><td>40.0</td></tr><tr><td>enclosing</td><td>1/15</td><td>6.7</td></tr><tr><td>hanging from</td><td>12/15</td><td>80.0</td></tr><tr><td>in</td><td>9/15</td><td>60.0</td></tr><tr><td>in front of</td><td>8/15</td><td>53.3</td></tr><tr><td>on</td><td>7/15</td><td>46.7</td></tr></tbody></table>
+<h2>轴三：时序与操作日志</h2>
+<p><img alt='时序轴' src='figures/v2_temporal.png'></p>
+<table><thead><tr><th>表示</th><th>regime</th><th>n</th><th>准确率 %</th><th>宏准确率 %</th><th>变化题（宏）%</th><th>未变题 %</th></tr></thead><tbody><tr><td><code>bbox</code></td><td>final</td><td>204</td><td>56.4</td><td>56.1</td><td>53.3</td><td>61.8</td></tr><tr><td><code>bbox</code></td><td>initial</td><td>204</td><td>46.6</td><td>42.6</td><td>25.1</td><td>64.7</td></tr><tr><td><code>bbox</code></td><td>traj</td><td>204</td><td>44.6</td><td>39.8</td><td>26.5</td><td>63.7</td></tr><tr><td><code>pixels</code></td><td>initial</td><td>204</td><td>47.5</td><td>38.9</td><td>32.0</td><td>61.8</td></tr><tr><td><code>pixels</code></td><td>traj</td><td>204</td><td>46.1</td><td>39.6</td><td>31.0</td><td>60.8</td></tr><tr><td><code>summary</code></td><td>final</td><td>204</td><td>58.8</td><td>58.2</td><td>56.1</td><td>63.7</td></tr><tr><td><code>summary</code></td><td>initial</td><td>204</td><td>45.6</td><td>42.6</td><td>25.1</td><td>62.7</td></tr><tr><td><code>summary</code></td><td>traj</td><td>204</td><td>44.1</td><td>42.0</td><td>23.4</td><td>65.7</td></tr></tbody></table>
+<p>题集：204 题 = 102 变化 + 102 未变；每个布局类别内 <strong>1:1 配对</strong>（above 47+47、beside 27+27、below 19+19、overlap 9+9），覆盖 152 个场景。题集里 above 占 46%，所以<strong>总体准确率会被常数答案抬高</strong>（总答 above 就有 46%）；比较一律看<strong>宏准确率</strong>（四类平均，机会 25%）。「变化题」是编辑真正改过答案的题，照抄初始状态的读者在这里恒为 0。每格 n=204、其中变化 102；按 Wilson 估计，变化题宏准确率的 95% 区间约 ±9 点。</p>
+<p>读法：<strong>变化题的宏准确率在 <code>initial</code> 和 <code>traj</code> 都停在地板</strong>——<code>bbox</code> 25.1% → 26.5%，<code>summary</code> 25.1% → 23.4%，四类机会正是 25%。把状态直接算好才跳到 53.3% / 56.1%（总体宏准确率最高 58.2%）。</p>
+<p>这不是「传播有成本」，是<strong>根本没有发生传播</strong>：日志写进上下文，模型在变化题上仍然按初始状态答（<code>traj</code> 有 48–50% 的答案与 <code>before</code> 逐字相同，见 <code>stuck_at_before</code>）。同一批题换成代码算好的状态，准确率翻倍——和位置轴（给 <code>dx</code> 就涨 54 点）是同一个机制：<strong>把中间量摆出来，模型才能用</strong>。</p>
+<h2>机制：它为什么不比较</h2>
+<p>三项旧检验（n=140 样本，方向性参考）加一项在 300 对上的分层重跑：</p>
+<table><thead><tr><th>检验</th><th>结果</th><th>含义</th></tr></thead><tbody><tr><td>纯减法探针</td><td>120/120 全对</td><td>会算</td></tr><tr><td>给中心点（summary）</td><td>x 字段 57.9%（同批 bbox 59.6%）</td><td>算了也不用</td></tr><tr><td>A/B 对调重问</td><td>85/98 对两向同答</td><td>不是比较器，是印象</td></tr><tr><td>开思考（4 类各 3，12 题）</td><td>12/12 全对，同批不开思考 0/12（p=0.0005）</td><td>给它算的时间，它能比</td></tr></tbody></table>
+<p>第四项值得单独说：同一批 12 道题（四类布局各 3 道），不开思考全错，开思考全对（精确 McNemar p=0.0005）。所以<strong>位置判断不是能力上限，是默认不做</strong>——这和「给差值就有效」是同一件事的两面：要么把中间量写进上下文，要么给它时间自己写。但思考模式在本机是分钟级（12 题约 20 分钟），比直接把 <code>dx</code> 算好贵两个数量级，且 n=12 只够说明方向，不能外推比例。</p>
+<p>合起来的解释是：<strong>一次前向只算一个量</strong>。被写进输出的量会算得准，没被写出来的靠印象。这解释了为什么「给差值」有效而「加一句请仔细比较」无效——后者不提供落笔的位置。</p>
+<h2>复现</h2>
+<pre><code>
+pip install -r requirements.txt
+export PYTHONPATH=src          # 或者 pip install -e .
+
+# 位置轴：300 对，按 layout 分层，num_ctx 2048
+SCENE_REL_OUT=results/relations_v2 python -c &quot;from scene import relation_axes as R; \
+  R.run([&#x27;bbox&#x27;,&#x27;crop&#x27;,&#x27;bbox_diff&#x27;,&#x27;given&#x27;], tasks=(&#x27;simple&#x27;,))&quot;
+
+# 谓词轴：260 对，按谓词分层；52 词表 + 原图需要 4096 窗口
+SCENE_REL_OUT=results/relations_v2p SCENE_SPECIFIC=predicate SCENE_NUM_CTX=4096 \
+  python -c &quot;from scene import relation_axes as R; R.run([&#x27;bbox&#x27;,&#x27;img_bbox&#x27;], tasks=(&#x27;specific&#x27;,))&quot;
+
+# 时序轴：204 题（102 变化 + 102 未变），三个 regime
+SCENE_STG_OUT=results/stages_v3 SCENE_STG_ITEMS=results/items/stage2_items_wide.jsonl \
+  SCENE_NUM_CTX=4096 python -c &quot;from scene import pipeline; pipeline.run_stage2()&quot;
+
+# 3B LoRA 臂（需 GPU；约 40 分钟，8GB 显存）
+export VL_MODEL_PATH=/path/to/Qwen2.5-VL-3B
+python scripts/build_lora_data.py
+python scripts/run_vl_lora.py --tag r2_ab
+python scripts/train_vl_lora.py --epochs 1
+python scripts/run_vl_lora.py --tag r3_lora --adapter lora_out/predicate_lora
+python scripts/compare_lora.py
+
+# 附加探针：R@K、多标签口径、思考模式
+python scripts/probe_topk.py
+python scripts/score_relaxed.py
+python scripts/probe_compare.py 12
+
+# 统计与报告
+python scripts/compare_conditions.py     # 配对检验 -&gt; paired.json
+python scripts/make_figures_v2.py        # 三张图
+python scripts/make_report_v2.py         # 本文件</code></pre>
+<h2>局限（自查清单）</h2>
+<ul><li><strong>原图条件不公平</strong>：<code>img</code> 只给类别名，不给哪个是 A。145/300 条（48.3%）存在同类多实例，模型无法定位。故主表用 <code>img_bbox</code>（框 + 原图）代表「给图」这一档；<code>overlay</code>（A 红 / B 青画在图上）只实现了渲染，没有跑全量，不进主表。</li><li><strong>多数类基线</strong>：谓词轴的真实基线是常数答案 5.8%（20 个谓词里最大的那类），不是 1/52=1.9%；已改成对常数基线比较并附 macro-F1。</li><li><strong>重复 pair</strong>：PSG 允许多谓词，已按 pair 去重（例如 <code>on</code>/<code>standing on</code> 只保留一个）。</li><li><strong>mask 缩放</strong>：旧实现放大时留空洞（面积不增、连通块碎裂），已改为裁剪重采样，并加了面积/连通性测试；依赖 mask 的时序数字因此重跑。</li><li><strong>谓词轴 + 思考模式不可用</strong>：分层 3 题里 2 题超过 300 秒未返回，唯一返回的一题 23 秒且正确。耗时跨两个数量级，说明部分题会陷入长推演；本机（8 GB 显存）拿不到稳定读数。</li><li><strong>位置轴 + 思考模式</strong>：旧版拿 <code>items[:limit]</code> 取前 12 条，恰好全部落在 <code>above</code> 一类，那一版的 12/12 已作废。分层重跑（四类各 3 题）后仍是 12/12，且同批不开思考是 0/12（精确 McNemar p=0.0005）——但 n=12、每题分钟级，只能作方向证据，不能外推比例。</li></ul></div></body></html>

@@ -1,0 +1,18 @@
+{
+  "bbox": {
+    "n": 160,
+    "accuracy": 0.4437
+  },
+  "bbox_diff": {
+    "n": 160,
+    "accuracy": 0.5125
+  },
+  "crop": {
+    "n": 160,
+    "accuracy": 0.425
+  },
+  "overlay": {
+    "n": 160,
+    "accuracy": 0.5625
+  }
+}

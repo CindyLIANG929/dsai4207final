@@ -1,0 +1,23 @@
+{
+  "simple": {},
+  "specific": {
+    "bbox": {
+      "n": 260,
+      "errors": 0,
+      "exact": 0.3192,
+      "layout_agrees": 0.7231
+    },
+    "img_bbox": {
+      "n": 260,
+      "errors": 0,
+      "exact": 0.4385,
+      "layout_agrees": 0.6808
+    },
+    "img_summary": {
+      "n": 260,
+      "errors": 0,
+      "exact": 0.4346,
+      "layout_agrees": 0.6769
+    }
+  }
+}

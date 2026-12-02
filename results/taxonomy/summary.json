@@ -1,0 +1,20 @@
+{
+  "bbox": {
+    "exact": 0.4444,
+    "category": 0.8333,
+    "layout": 0.5833,
+    "n": 36
+  },
+  "mask": {
+    "exact": 0.6667,
+    "category": 0.9167,
+    "layout": 0.8333,
+    "n": 36
+  },
+  "summary": {
+    "exact": 0.5,
+    "category": 0.9167,
+    "layout": 0.6389,
+    "n": 36
+  }
+}

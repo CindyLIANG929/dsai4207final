@@ -1,0 +1,552 @@
+{
+  "pairs": 2056,
+  "classes": 21,
+  "train": 1025,
+  "test": 260,
+  "majority_baseline": 0.057692307692307696,
+  "clip": {
+    "accuracy": 0.12307692307692308,
+    "macro_f1": 0.07890364342740318,
+    "per_class": {
+      "attached to": {
+        "hit": 0,
+        "n": 15
+      },
+      "beside": {
+        "hit": 6,
+        "n": 15
+      },
+      "driving on": {
+        "hit": 4,
+        "n": 15
+      },
+      "enclosing": {
+        "hit": 0,
+        "n": 15
+      },
+      "flying over": {
+        "hit": 0,
+        "n": 10
+      },
+      "hanging from": {
+        "hit": 0,
+        "n": 15
+      },
+      "in": {
+        "hit": 0,
+        "n": 15
+      },
+      "in front of": {
+        "hit": 8,
+        "n": 15
+      },
+      "jumping over": {
+        "hit": 0,
+        "n": 4
+      },
+      "leaning on": {
+        "hit": 0,
+        "n": 12
+      },
+      "lying on": {
+        "hit": 0,
+        "n": 11
+      },
+      "on": {
+        "hit": 4,
+        "n": 15
+      },
+      "on back of": {
+        "hit": 0,
+        "n": 6
+      },
+      "over": {
+        "hit": 4,
+        "n": 15
+      },
+      "painted on": {
+        "hit": 0,
+        "n": 0
+      },
+      "parked on": {
+        "hit": 1,
+        "n": 15
+      },
+      "running on": {
+        "hit": 0,
+        "n": 12
+      },
+      "sitting on": {
+        "hit": 2,
+        "n": 15
+      },
+      "standing on": {
+        "hit": 2,
+        "n": 15
+      },
+      "touching": {
+        "hit": 0,
+        "n": 10
+      },
+      "walking on": {
+        "hit": 1,
+        "n": 15
+      }
+    }
+  },
+  "geom": {
+    "accuracy": 0.2,
+    "macro_f1": 0.14024460607062228,
+    "per_class": {
+      "attached to": {
+        "hit": 3,
+        "n": 15
+      },
+      "beside": {
+        "hit": 5,
+        "n": 15
+      },
+      "driving on": {
+        "hit": 3,
+        "n": 15
+      },
+      "enclosing": {
+        "hit": 4,
+        "n": 15
+      },
+      "flying over": {
+        "hit": 0,
+        "n": 10
+      },
+      "hanging from": {
+        "hit": 3,
+        "n": 15
+      },
+      "in": {
+        "hit": 2,
+        "n": 15
+      },
+      "in front of": {
+        "hit": 9,
+        "n": 15
+      },
+      "jumping over": {
+        "hit": 0,
+        "n": 4
+      },
+      "leaning on": {
+        "hit": 0,
+        "n": 12
+      },
+      "lying on": {
+        "hit": 0,
+        "n": 11
+      },
+      "on": {
+        "hit": 0,
+        "n": 15
+      },
+      "on back of": {
+        "hit": 0,
+        "n": 6
+      },
+      "over": {
+        "hit": 8,
+        "n": 15
+      },
+      "painted on": {
+        "hit": 0,
+        "n": 0
+      },
+      "parked on": {
+        "hit": 4,
+        "n": 15
+      },
+      "running on": {
+        "hit": 0,
+        "n": 12
+      },
+      "sitting on": {
+        "hit": 4,
+        "n": 15
+      },
+      "standing on": {
+        "hit": 5,
+        "n": 15
+      },
+      "touching": {
+        "hit": 0,
+        "n": 10
+      },
+      "walking on": {
+        "hit": 2,
+        "n": 15
+      }
+    }
+  },
+  "labels": {
+    "accuracy": 0.3076923076923077,
+    "macro_f1": 0.23926774290580868,
+    "per_class": {
+      "attached to": {
+        "hit": 2,
+        "n": 15
+      },
+      "beside": {
+        "hit": 4,
+        "n": 15
+      },
+      "driving on": {
+        "hit": 9,
+        "n": 15
+      },
+      "enclosing": {
+        "hit": 6,
+        "n": 15
+      },
+      "flying over": {
+        "hit": 0,
+        "n": 10
+      },
+      "hanging from": {
+        "hit": 9,
+        "n": 15
+      },
+      "in": {
+        "hit": 8,
+        "n": 15
+      },
+      "in front of": {
+        "hit": 5,
+        "n": 15
+      },
+      "jumping over": {
+        "hit": 0,
+        "n": 4
+      },
+      "leaning on": {
+        "hit": 0,
+        "n": 12
+      },
+      "lying on": {
+        "hit": 0,
+        "n": 11
+      },
+      "on": {
+        "hit": 6,
+        "n": 15
+      },
+      "on back of": {
+        "hit": 0,
+        "n": 6
+      },
+      "over": {
+        "hit": 10,
+        "n": 15
+      },
+      "painted on": {
+        "hit": 0,
+        "n": 0
+      },
+      "parked on": {
+        "hit": 7,
+        "n": 15
+      },
+      "running on": {
+        "hit": 0,
+        "n": 12
+      },
+      "sitting on": {
+        "hit": 6,
+        "n": 15
+      },
+      "standing on": {
+        "hit": 2,
+        "n": 15
+      },
+      "touching": {
+        "hit": 0,
+        "n": 10
+      },
+      "walking on": {
+        "hit": 6,
+        "n": 15
+      }
+    }
+  },
+  "clip+geom": {
+    "accuracy": 0.16923076923076924,
+    "macro_f1": 0.11819520291054507,
+    "per_class": {
+      "attached to": {
+        "hit": 1,
+        "n": 15
+      },
+      "beside": {
+        "hit": 7,
+        "n": 15
+      },
+      "driving on": {
+        "hit": 2,
+        "n": 15
+      },
+      "enclosing": {
+        "hit": 1,
+        "n": 15
+      },
+      "flying over": {
+        "hit": 0,
+        "n": 10
+      },
+      "hanging from": {
+        "hit": 1,
+        "n": 15
+      },
+      "in": {
+        "hit": 1,
+        "n": 15
+      },
+      "in front of": {
+        "hit": 9,
+        "n": 15
+      },
+      "jumping over": {
+        "hit": 0,
+        "n": 4
+      },
+      "leaning on": {
+        "hit": 0,
+        "n": 12
+      },
+      "lying on": {
+        "hit": 0,
+        "n": 11
+      },
+      "on": {
+        "hit": 6,
+        "n": 15
+      },
+      "on back of": {
+        "hit": 0,
+        "n": 6
+      },
+      "over": {
+        "hit": 8,
+        "n": 15
+      },
+      "painted on": {
+        "hit": 0,
+        "n": 0
+      },
+      "parked on": {
+        "hit": 1,
+        "n": 15
+      },
+      "running on": {
+        "hit": 0,
+        "n": 12
+      },
+      "sitting on": {
+        "hit": 3,
+        "n": 15
+      },
+      "standing on": {
+        "hit": 3,
+        "n": 15
+      },
+      "touching": {
+        "hit": 0,
+        "n": 10
+      },
+      "walking on": {
+        "hit": 1,
+        "n": 15
+      }
+    }
+  },
+  "clip+geom+labels": {
+    "accuracy": 0.2692307692307692,
+    "macro_f1": 0.19910854141740522,
+    "per_class": {
+      "attached to": {
+        "hit": 3,
+        "n": 15
+      },
+      "beside": {
+        "hit": 8,
+        "n": 15
+      },
+      "driving on": {
+        "hit": 7,
+        "n": 15
+      },
+      "enclosing": {
+        "hit": 2,
+        "n": 15
+      },
+      "flying over": {
+        "hit": 0,
+        "n": 10
+      },
+      "hanging from": {
+        "hit": 5,
+        "n": 15
+      },
+      "in": {
+        "hit": 4,
+        "n": 15
+      },
+      "in front of": {
+        "hit": 6,
+        "n": 15
+      },
+      "jumping over": {
+        "hit": 0,
+        "n": 4
+      },
+      "leaning on": {
+        "hit": 0,
+        "n": 12
+      },
+      "lying on": {
+        "hit": 0,
+        "n": 11
+      },
+      "on": {
+        "hit": 7,
+        "n": 15
+      },
+      "on back of": {
+        "hit": 0,
+        "n": 6
+      },
+      "over": {
+        "hit": 11,
+        "n": 15
+      },
+      "painted on": {
+        "hit": 0,
+        "n": 0
+      },
+      "parked on": {
+        "hit": 3,
+        "n": 15
+      },
+      "running on": {
+        "hit": 0,
+        "n": 12
+      },
+      "sitting on": {
+        "hit": 4,
+        "n": 15
+      },
+      "standing on": {
+        "hit": 9,
+        "n": 15
+      },
+      "touching": {
+        "hit": 0,
+        "n": 10
+      },
+      "walking on": {
+        "hit": 1,
+        "n": 15
+      }
+    }
+  },
+  "geom+labels": {
+    "accuracy": 0.3346153846153846,
+    "macro_f1": 0.24886882165525104,
+    "per_class": {
+      "attached to": {
+        "hit": 1,
+        "n": 15
+      },
+      "beside": {
+        "hit": 6,
+        "n": 15
+      },
+      "driving on": {
+        "hit": 9,
+        "n": 15
+      },
+      "enclosing": {
+        "hit": 3,
+        "n": 15
+      },
+      "flying over": {
+        "hit": 0,
+        "n": 10
+      },
+      "hanging from": {
+        "hit": 7,
+        "n": 15
+      },
+      "in": {
+        "hit": 8,
+        "n": 15
+      },
+      "in front of": {
+        "hit": 9,
+        "n": 15
+      },
+      "jumping over": {
+        "hit": 0,
+        "n": 4
+      },
+      "leaning on": {
+        "hit": 0,
+        "n": 12
+      },
+      "lying on": {
+        "hit": 0,
+        "n": 11
+      },
+      "on": {
+        "hit": 7,
+        "n": 15
+      },
+      "on back of": {
+        "hit": 0,
+        "n": 6
+      },
+      "over": {
+        "hit": 12,
+        "n": 15
+      },
+      "painted on": {
+        "hit": 0,
+        "n": 0
+      },
+      "parked on": {
+        "hit": 10,
+        "n": 15
+      },
+      "running on": {
+        "hit": 0,
+        "n": 12
+      },
+      "sitting on": {
+        "hit": 5,
+        "n": 15
+      },
+      "standing on": {
+        "hit": 8,
+        "n": 15
+      },
+      "touching": {
+        "hit": 0,
+        "n": 10
+      },
+      "walking on": {
+        "hit": 2,
+        "n": 15
+      }
+    }
+  },
+  "group_cv_accuracy": 0.4139182198285026,
+  "group_cv_macro_f1": 0.2545527660950405,
+  "mlp_group_cv_accuracy": 0.4338766446979897,
+  "mlp_group_cv_macro_f1": 0.24042821852028995,
+  "llm_zero_shot": 0.438
+}

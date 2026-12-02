@@ -1,0 +1,33 @@
+{
+  "simple": {
+    "bbox": {
+      "n": 300,
+      "errors": 0,
+      "left": 0.5407,
+      "right": 0.5455,
+      "above": 0.6242,
+      "under": 0.6242,
+      "overlap": 0.7267,
+      "mean_field": 0.6122,
+      "all_five": 0.1971,
+      "n_x": 209,
+      "n_y": 298,
+      "n_all": 208
+    },
+    "bbox_diff": {
+      "n": 300,
+      "errors": 0,
+      "left": 0.8086,
+      "right": 0.8038,
+      "above": 0.7685,
+      "under": 0.7685,
+      "overlap": 0.9733,
+      "mean_field": 0.8245,
+      "all_five": 0.5865,
+      "n_x": 209,
+      "n_y": 298,
+      "n_all": 208
+    }
+  },
+  "specific": {}
+}

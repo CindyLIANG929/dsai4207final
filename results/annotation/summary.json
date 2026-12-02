@@ -1,0 +1,12 @@
+{
+  "pairs": 345,
+  "by_relation": {
+    "contact": 271,
+    "enclosure": 74
+  },
+  "involving_stuff": 208,
+  "thing_only": 137,
+  "by_scene": 39,
+  "queue": "results\\annotation\\queue.csv",
+  "sheet": "results\\annotation\\sheet.html"
+}

@@ -1,0 +1,73 @@
+{
+  "condition": "bbox",
+  "n_pairs": 97,
+  "accuracy": 0.1649,
+  "exact_mirror_rate": 0.0206,
+  "accuracy_when_mirror": 0.5,
+  "accuracy_when_not": 0.1579,
+  "n_not": 95,
+  "abstain_rate": 0.3814,
+  "accuracy_when_abstained": 0.0,
+  "defer_on_abstain": {
+    "coverage": 0.6186,
+    "model_accuracy_on_kept": 0.2667,
+    "accuracy_after_defer": 0.5464
+  },
+  "deferral_curve": [
+    {
+      "min_agreement": 0,
+      "coverage": 1.0,
+      "defer_rate": 0.0,
+      "accuracy": 0.1649,
+      "random_baseline": 0.1649
+    },
+    {
+      "min_agreement": 1,
+      "coverage": 0.9588,
+      "defer_rate": 0.0412,
+      "accuracy": 0.2062,
+      "random_baseline": 0.1994
+    },
+    {
+      "min_agreement": 2,
+      "coverage": 0.4536,
+      "defer_rate": 0.5464,
+      "accuracy": 0.6804,
+      "random_baseline": 0.6212
+    },
+    {
+      "min_agreement": 3,
+      "coverage": 0.2371,
+      "defer_rate": 0.7629,
+      "accuracy": 0.8351,
+      "random_baseline": 0.802
+    },
+    {
+      "min_agreement": 4,
+      "coverage": 0.0619,
+      "defer_rate": 0.9381,
+      "accuracy": 0.9485,
+      "random_baseline": 0.9483
+    }
+  ],
+  "mechanism": {
+    "x": {
+      "n": 98,
+      "both_true": 28,
+      "both_false": 57,
+      "mirrored": 13,
+      "antisymmetry_rate": 0.1327,
+      "agrees_with_relation": 0.551,
+      "agrees_with_absolute": 0.7143
+    },
+    "y": {
+      "n": 139,
+      "both_true": 12,
+      "both_false": 90,
+      "mirrored": 37,
+      "antisymmetry_rate": 0.2662,
+      "agrees_with_relation": 0.6115,
+      "agrees_with_absolute": 0.705
+    }
+  }
+}

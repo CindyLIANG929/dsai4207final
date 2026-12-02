@@ -1,0 +1,50 @@
+seed: 4207
+
+dataset:
+  name: PSG
+  mirror: wliafe/PSG (validation split = official test split)
+  scenes: 400
+  objects: 5152
+
+items:
+  per_class: 75
+  per_family: 30
+  temporal_per_family: 24
+  seed: 4207
+  families:
+    - contact
+    - enclosure
+    - fill
+    - components
+    - area_compare
+    - box_overlap
+    - bbox_state
+    - occlusion
+  temporal_families:
+    - state_at
+    - contact_at
+    - fill_at
+    - diff_ids
+    - order_changed
+
+conditions:
+  - bbox
+  - mask
+  - summary
+  - pixels
+
+model:
+  provider: ollama
+  name: qwen3.5:9b
+  temperature: 0.0
+  seed: 4207
+  timeout_seconds: 240
+  # 这份配置只被旧的 stage-1 家族流水线（scripts/run.py 等）读取。
+  # 关系轴不走这里：位置轴用 2048，谓词轴用 4096（52 词表 + 原图会超窗），
+  # 由环境变量 SCENE_NUM_CTX 控制，最终报告写的是实际用过的那个数。
+  num_ctx: 8192
+  think: false
+
+metrics:
+  fill_tolerance: 0.05
+  bbox_tolerance_px: 1.0
